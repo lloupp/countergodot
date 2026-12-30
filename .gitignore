@@ -1,0 +1,11 @@
+# Godot 4 default ignore patterns for this project
+godot/
+*.pid*
+*.pids*
+
+# Editor import scratch (only needed if committing from Windows/PowerShell)
+# .import.cfg
+# .import.cache
+build/
+android/*.keystore
+.godot/

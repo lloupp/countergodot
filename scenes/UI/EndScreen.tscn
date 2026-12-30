@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[node name="EndScreen" type="CanvasLayer"]
+[node name="WinnerLabel" type="Label" parent="."] text = "BLUE WINS!"
+[node name="BackButton" type="Button" parent="."] text = "BACK TO MENU"

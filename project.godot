@@ -1,0 +1,58 @@
+; Engine configuration file
+; Godot 4.x project for a Counter-Strike-inspired Team Deathmatch FPS.
+; All runtime code is GDScript (no C++/GDExtension beyond the built-in ENet).
+
+config_version = 5
+
+[application]
+
+config_name = "CounterGodot"
+config/icon = "res://assets/icon.png"
+config_description = "3D Team Deathmatch FPS inspired by Counter-Strike, Godot 4 + GDScript."
+run/main_scene = "res://scenes/Main.tscn"
+fit_content = true
+
+feature_tags = [ "custom", "editor" ]
+
+[autoload]
+
+GameManager = "*res://scripts/autoload/GameManager.gd"
+NetworkManager = "*res://scripts/autoload/NetworkManager.gd"
+TeamManager = "*res://scripts/autoload/TeamManager.gd"
+InputManager = "*res://scripts/autoload/InputManager.gd"
+
+[display]
+
+window/size/viewport_width = 1280
+window/size/viewport_height = 720
+window/handheld/orientation = "landscape"
+window/size/resizable = true
+# Placeholder viewport defaults; the actual in-game size is handled by Main.tscn root.
+window/dimensions/min_width = 640
+window/dimensions/min_height = 360
+
+[input_devices]
+
+pointing/emulate_touch_mouse_from_pointer = true
+keyboard/wrap_when_enabled = true
+
+[physics]
+
+physics/common/physics_ticks_per_second = 30
+
+[physics]
+physics/common/physics_ticks_per_second = 30
+
+[layer_names]
+2d_physics/layer_1="World"
+3d_physics/layer_1="World"
+3d_physics/layer_2="Player"
+3d_physics/layer_3="Enemy"
+3d_physics/layer_4="Weapon"
+
+[rendering]
+renderer/rendering_method = "gl_compatibility"
+environment/defaults/default_clear_color = Color(0.16, 0.25, 0.38, 1)
+
+[rendering/textures]
+vram_compression/import_etc2_astc = true

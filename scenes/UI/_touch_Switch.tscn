@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3]
+[node name="Switch" type="Button"]
+text = "SWAP"
+anchors_preset = 8
+offset_left = -140.0 offset_top = -140.0 offset_right = -20.0 offset_bottom = -20.0
