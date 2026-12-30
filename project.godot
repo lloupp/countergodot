@@ -9,7 +9,7 @@ config_version = 5
 config_name = "CounterGodot"
 config/icon = "res://assets/icon.png"
 config_description = "3D Team Deathmatch FPS inspired by Counter-Strike, Godot 4 + GDScript."
-run/main_scene = "res://scenes/Main.tscn"
+run/main_scene = "res://scenes/UI/MainMenu.tscn"
 fit_content = true
 
 feature_tags = [ "custom", "editor" ]
@@ -20,6 +20,7 @@ GameManager = "*res://scripts/autoload/GameManager.gd"
 NetworkManager = "*res://scripts/autoload/NetworkManager.gd"
 TeamManager = "*res://scripts/autoload/TeamManager.gd"
 InputManager = "*res://scripts/autoload/InputManager.gd"
+UpdateManager = "*res://scripts/autoload/UpdateManager.gd"
 
 [display]
 

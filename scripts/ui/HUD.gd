@@ -1,6 +1,21 @@
-# HUD — health, ammo, score + kill feed. Reads GameManager each frame.
+# HUD — gameplay refs CS2/Valorant: score topo-centro, kill feed topo-direita,
+# crosshair no centro da tela (à altura da cabeça).
 extends CanvasLayer
 var _feed: Array[String] = []
+
+func _ready() -> void:
+	# Position once (viewport may resize on mobile): anchors, not fixed pixels.
+	$ScoreLabel.set_anchors_preset(Control.PRESET_CENTER_TOP)
+	$ScoreLabel.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	$ScoreLabel.add_theme_font_size_override("font_size", 28)
+	$KillFeed.set_anchors_preset(Control.PRESET_TOP_RIGHT)
+	$KillFeed.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	$KillFeed.add_theme_font_size_override("font_size", 18)
+	$Crosshair.set_anchors_preset(Control.PRESET_CENTER)
+	$Crosshair.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	$Crosshair.add_theme_font_size_override("font_size", 32)
+	$HealthLabel.set_anchors_preset(Control.PRESET_BOTTOM_LEFT)
+	$HealthLabel.add_theme_font_size_override("font_size", 24)
 
 func _process(_delta: float) -> void:
 	$HealthLabel.text = "HP: %d" % _player_hp()
