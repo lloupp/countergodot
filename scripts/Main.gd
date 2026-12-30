@@ -4,6 +4,7 @@ extends Node3D
 func _ready() -> void:
 	var level := preload("res://scenes/Level.tscn").instantiate()
 	add_child(level)
+	add_child(preload("res://scenes/UI/HUD.tscn").instantiate())
 	# Offline default: host is BLUE; register so respawns/score work without a peer.
 	if not get_node_or_null("/root/NetworkManager").is_server():
 		get_node_or_null("/root/TeamManager").register_self("Host", 0)
@@ -27,7 +28,7 @@ func _ready() -> void:
 		if kind == "human":
 			var p = preload("res://scenes/Player.tscn").instantiate()
 			add_child(p)
-			p.setup(int(entry["id"]), int(entry["team"]))
+			p.setup(int(entry["id"]), int(entry["team"])); p.rotation.y = -PI/2 if int(entry["team"]) == 0 else PI/2
 			p.global_position = _spawn_for(int(entry["team"]), level)
 		elif kind == "bot":
 			var b = preload("res://scenes/Bot.tscn").instantiate()
