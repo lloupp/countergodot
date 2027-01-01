@@ -1,1 +1,295 @@
-IyBCb3Qg4oCUIENoYXJhY3RlckJvZHkzRCB3aXRoIFBBVFJPTC9DSEFTRS9BVFRBQ0sgc3RhdGVzLgojIERlY2lzaW9ucyBydW4gb24gYSAxMCBIeiB0aWNrIChtb2JpbGUtZnJpZW5kbHkpLCBidXQgbW92ZW1lbnQgcnVucyBldmVyeSBwaHlzaWNzCiMgZnJhbWUsIHNvIHRoZSBib3QgcmVhbGx5IHRyYXZlbHMgYXQgbW92ZV9zcGVlZC4gUGVyY2VwdGlvbiBuZWVkcyBsaW5lIG9mIHNpZ2h0CiMgKHJheWNhc3QpLCBhIGZpZWxkIG9mIHZpZXcgYW5kIGEgbWF4IHJhbmdlOiBubyBzZWVpbmcgdGhyb3VnaCB3YWxscy4KY2xhc3NfbmFtZSBCb3QKZXh0ZW5kcyBDaGFyYWN0ZXJCb2R5M0QKCmVudW0gU3RhdGUgeyBJRExFLCBQQVRST0wsIENIQVNFLCBBVFRBQ0ssIERFQUQgfQoKQGV4cG9ydCB2YXIgbW92ZV9zcGVlZCA6PSA0LjAKQGV4cG9ydCB2YXIgcGVyY2VwdGlvbl9yYW5nZSA6PSAyOC4wCkBleHBvcnQgdmFyIGZvdl9kZWdyZWVzIDo9IDExMC4wCkBleHBvcnQgdmFyIGF0dGFja19yYW5nZSA6PSAxNi4wCkBleHBvcnQgdmFyIHByZWZlcnJlZF9yYW5nZSA6PSA3LjAKQGV4cG9ydCB2YXIgcGF0cm9sX3JhZGl1cyA6PSA4LjAKQGV4cG9ydCB2YXIgZmlyZV9pbnRlcnZhbCA6PSAwLjI4CkBleHBvcnQgdmFyIHNob3RfZGFtYWdlIDo9IDE0CiMjIEhpdCBjaGFuY2UgYXQgcG9pbnQgYmxhbms7IGl0IGZhbGxzIHdpdGggZGlzdGFuY2UgKHNlZSBfaGl0X2NoYW5jZSkuCkBleHBvcnQgdmFyIGJhc2VfaGl0X2NoYW5jZSA6PSAwLjcKQGV4cG9ydCB2YXIgbWVtb3J5X3RpbWUgOj0gMy4wCgp2YXIgc3RhdGU6IGludCA9IFN0YXRlLlBBVFJPTAp2YXIgaGVhbHRoIDo9IDEwMAp2YXIgbWF4X2hlYWx0aCA6PSAxMDAKdmFyIGRlYWQgOj0gZmFsc2UKdmFyIF90ZWFtX2lkIDo9IDEKdmFyIF9hY3Rvcl9pZCA6PSAtMQp2YXIgX3RhcmdldDogTm9kZTNECnZhciBfdGFyZ2V0X3Zpc2libGUgOj0gZmFsc2UKdmFyIF9sYXN0X3NlZW5fcG9zIDo9IFZlY3RvcjMuWkVSTwp2YXIgX2xhc3Rfc2Vlbl9hdCA6PSAtMTAwLjAKdmFyIF90aGlua190aW1lciA6PSAwLjAKdmFyIF9maXJlX3RpbWVyIDo9IDAuMAp2YXIgX3N0cmFmZV9kaXIgOj0gMS4wCnZhciBfc3RyYWZlX3RpbWVyIDo9IDAuMAp2YXIgX2hvbWUgOj0gVmVjdG9yMy5aRVJPCnZhciBfcGF0cm9sX3BvaW50IDo9IFZlY3RvcjMuWkVSTwp2YXIgX3NhdmVkX2NvbGxpc2lvbl9sYXllciA6PSAyCnZhciBfc2hvdF9zb3VuZDogQXVkaW9TdHJlYW1QbGF5ZXIzRAoKZnVuYyBnZXRfdGVhbSgpIC0+IGludDogcmV0dXJuIF90ZWFtX2lkCgojIyBDYWxsZWQgYnkgTWFpbiBhZnRlciBwb3NpdGlvbmluZywgc28gaG9tZS9wYXRyb2wgc3RhcnQgYXQgdGhlIHJlYWwgc3Bhd24uCmZ1bmMgc2V0dXAodGVhbV9pZDogaW50LCBhY3Rvcl9pZDogaW50ID0gLTEpIC0+IHZvaWQ6CglfdGVhbV9pZCA9IHRlYW1faWQKCV9hY3Rvcl9pZCA9IGFjdG9yX2lkCglfaG9tZSA9IGdsb2JhbF9wb3NpdGlvbgoJX3BhdHJvbF9wb2ludCA9IGdsb2JhbF9wb3NpdGlvbgoJYWRkX3RvX2dyb3VwKCJhY3RvcnMiKQoKZnVuYyBfcmVhZHkoKSAtPiB2b2lkOgoJX3NhdmVkX2NvbGxpc2lvbl9sYXllciA9IGNvbGxpc2lvbl9sYXllcgoJaWYgX2hvbWUgPT0gVmVjdG9yMy5aRVJPOgoJCV9ob21lID0gZ2xvYmFsX3Bvc2l0aW9uCgkJX3BhdHJvbF9wb2ludCA9IGdsb2JhbF9wb3NpdGlvbgoJX3Nob3Rfc291bmQgPSBBdWRpb1N0cmVhbVBsYXllcjNELm5ldygpCglfc2hvdF9zb3VuZC5zdHJlYW0gPSBsb2FkKCJyZXM6Ly9hc3NldHMvc291bmRzL3NtZy53YXYiKQoJX3Nob3Rfc291bmQubWF4X2Rpc3RhbmNlID0gNDAuMAoJYWRkX2NoaWxkKF9zaG90X3NvdW5kKQoKZnVuYyB0YWtlX2RhbWFnZShhbW91bnQ6IGludCwgYXR0YWNrZXJfdGVhbTogaW50ID0gLTEpIC0+IHZvaWQ6CglpZiBkZWFkIG9yIGhlYWx0aCA8PSAwOgoJCXJldHVybgoJaWYgYXR0YWNrZXJfdGVhbSA9PSBfdGVhbV9pZDoKCQlyZXR1cm4gIyBObyBmcmllbmRseSBmaXJlLgoJaGVhbHRoID0gbWF4KDAsIGhlYWx0aCAtIGFtb3VudCkKCWlmIGhlYWx0aCA8PSAwOgoJCWRpZShhdHRhY2tlcl90ZWFtIGlmIGF0dGFja2VyX3RlYW0gPj0gMCBlbHNlIDEgLSBfdGVhbV9pZCkKCmZ1bmMgZGllKGF0dGFja2VyX3RlYW06IGludCkgLT4gdm9pZDoKCWlmIGRlYWQ6CgkJcmV0dXJuCglkZWFkID0gdHJ1ZQoJc3RhdGUgPSBTdGF0ZS5ERUFECgl2aXNpYmxlID0gZmFsc2UKCXNldF9jb2xsaXNpb25fbGF5ZXIoMCkKCXZlbG9jaXR5ID0gVmVjdG9yMy5aRVJPCglfdGFyZ2V0ID0gbnVsbAoJX3RhcmdldF92aXNpYmxlID0gZmFsc2UKCXZhciBnbSA6PSBnZXRfbm9kZV9vcl9udWxsKCIvcm9vdC9HYW1lTWFuYWdlciIpCglpZiBnbSBhbmQgZ20uaGFzX21ldGhvZCgib25fYWN0b3JfZGllZCIpOgoJCWdtLm9uX2FjdG9yX2RpZWQoX2FjdG9yX2lkLCBhdHRhY2tlcl90ZWFtLCBzZWxmKQoKIyMgUmVzdG9yZSB0aGUgYm90IGF0IGEgc3Bhd24gcG9pbnQgKGNhbGxlZCBieSBHYW1lTWFuYWdlciBhZnRlciByZXNwYXduX3RpbWUpLgpmdW5jIHJlc3Bhd24oc3Bhd25fcG9zaXRpb246IFZlY3RvcjMpIC0+IHZvaWQ6CglnbG9iYWxfcG9zaXRpb24gPSBzcGF3bl9wb3NpdGlvbgoJX2hvbWUgPSBzcGF3bl9wb3NpdGlvbgoJX3BhdHJvbF9wb2ludCA9IHNwYXduX3Bvc2l0aW9uCgl2ZWxvY2l0eSA9IFZlY3RvcjMuWkVSTwoJaGVhbHRoID0gbWF4X2hlYWx0aAoJZGVhZCA9IGZhbHNlCglzdGF0ZSA9IFN0YXRlLlBBVFJPTAoJdmlzaWJsZSA9IHRydWUKCXNldF9jb2xsaXNpb25fbGF5ZXIoX3NhdmVkX2NvbGxpc2lvbl9sYXllcikKCV90YXJnZXQgPSBudWxsCglfdGFyZ2V0X3Zpc2libGUgPSBmYWxzZQoJcm90YXRpb24ueSA9IC1QSSAvIDIuMCBpZiBzcGF3bl9wb3NpdGlvbi54IDwgMC4wIGVsc2UgUEkgLyAyLjAKCmZ1bmMgX3BoeXNpY3NfcHJvY2VzcyhkZWx0YTogZmxvYXQpIC0+IHZvaWQ6CglpZiBkZWFkOgoJCXJldHVybgoJX3RoaW5rX3RpbWVyIC09IGRlbHRhCglpZiBfdGhpbmtfdGltZXIgPD0gMC4wOgoJCV90aGlua190aW1lciA9IDAuMSAjIDEwIEh6IGRlY2lzaW9uczsgbW92ZW1lbnQgYmVsb3cgaXMgZXZlcnkgZnJhbWUuCgkJX3RoaW5rKCkKCV9maXJlX3RpbWVyIC09IGRlbHRhCglfbW92ZShkZWx0YSkKCWlmIHN0YXRlID09IFN0YXRlLkFUVEFDSyBhbmQgX3RhcmdldF92aXNpYmxlIGFuZCBfdGFyZ2V0IGFuZCBpc19pbnN0YW5jZV92YWxpZChfdGFyZ2V0KToKCQlfdHJ5X3Nob290KCkKCmZ1bmMgX21vdmUoZGVsdGE6IGZsb2F0KSAtPiB2b2lkOgoJdmFyIGdvYWwgOj0gX3BhdHJvbF9wb2ludAoJdmFyIHN0b3BfZGlzdGFuY2UgOj0gMC42CglpZiBzdGF0ZSA9PSBTdGF0ZS5DSEFTRToKCQlnb2FsID0gX2xhc3Rfc2Vlbl9wb3MKCWVsaWYgc3RhdGUgPT0gU3RhdGUuQVRUQUNLIGFuZCBfdGFyZ2V0IGFuZCBpc19pbnN0YW5jZV92YWxpZChfdGFyZ2V0KToKCQlnb2FsID0gX3RhcmdldC5nbG9iYWxfcG9zaXRpb24KCQlzdG9wX2Rpc3RhbmNlID0gcHJlZmVycmVkX3JhbmdlCgl2YXIgdG8gOj0gZ29hbCAtIGdsb2JhbF9wb3NpdGlvbgoJdG8ueSA9IDAuMAoJdmFyIGRpc3QgOj0gdG8ubGVuZ3RoKCkKCXZhciBkZXNpcmVkIDo9IFZlY3RvcjMuWkVSTwoJaWYgZGlzdCA+IHN0b3BfZGlzdGFuY2U6CgkJZGVzaXJlZCA9IHRvLm5vcm1hbGl6ZWQoKSAqIG1vdmVfc3BlZWQKCWVsaWYgc3RhdGUgPT0gU3RhdGUuQVRUQUNLIGFuZCBfdGFyZ2V0X3Zpc2libGU6CgkJIyBTdHJhZmUgc2lkZXdheXMgYXQgY29tYmF0IHJhbmdlIGluc3RlYWQgb2YgcHVzaGluZyBpbnRvIHRoZSBwbGF5ZXIuCgkJX3N0cmFmZV90aW1lciAtPSBkZWx0YQoJCWlmIF9zdHJhZmVfdGltZXIgPD0gMC4wOgoJCQlfc3RyYWZlX3RpbWVyID0gcmFuZGZfcmFuZ2UoMC44LCAxLjYpCgkJCV9zdHJhZmVfZGlyID0gLV9zdHJhZmVfZGlyCgkJdmFyIHNpZGUgOj0gVmVjdG9yMygtdG8ueiwgMCwgdG8ueCkubm9ybWFsaXplZCgpIGlmIGRpc3QgPiAwLjAxIGVsc2UgVmVjdG9yMy5SSUdIVAoJCWRlc2lyZWQgPSBzaWRlICogX3N0cmFmZV9kaXIgKiBtb3ZlX3NwZWVkICogMC41NQoJZGVzaXJlZCA9IF9hdm9pZF9vYnN0YWNsZXMoZGVzaXJlZCkKCWRlc2lyZWQgKz0gX3NlcGFyYXRpb24oKQoJdmVsb2NpdHkueCA9IGRlc2lyZWQueAoJdmVsb2NpdHkueiA9IGRlc2lyZWQuegoJIyBGYWNlIG1vdmVtZW50LCBvciB0aGUgdGFyZ2V0IHdoaWxlIGF0dGFja2luZy4KCXZhciBmYWNlIDo9IHRvCglpZiBzdGF0ZSA9PSBTdGF0ZS5BVFRBQ0sgYW5kIF90YXJnZXQgYW5kIGlzX2luc3RhbmNlX3ZhbGlkKF90YXJnZXQpOgoJCWZhY2UgPSBfdGFyZ2V0Lmdsb2JhbF9wb3NpdGlvbiAtIGdsb2JhbF9wb3NpdGlvbgoJCWZhY2UueSA9IDAuMAoJaWYgZmFjZS5sZW5ndGgoKSA+IDAuMToKCQl2YXIgdGFyZ2V0X3lhdyA6PSBhdGFuMigtZmFjZS54LCAtZmFjZS56KQoJCXJvdGF0aW9uLnkgPSBsZXJwX2FuZ2xlKHJvdGF0aW9uLnksIHRhcmdldF95YXcsIGNsYW1wZihkZWx0YSAqIDguMCwgMC4wLCAxLjApKQoJdmFyIGdyYXZpdHkgOj0gZmxvYXQoUHJvamVjdFNldHRpbmdzLmdldF9zZXR0aW5nKCJwaHlzaWNzLzNkL2RlZmF1bHRfZ3Jhdml0eSIsIDkuOCkpCglpZiBpc19vbl9mbG9vcigpOgoJCWlmIHZlbG9jaXR5LnkgPCAwLjA6CgkJCXZlbG9jaXR5LnkgPSAwLjAKCWVsc2U6CgkJdmVsb2NpdHkueSAtPSBncmF2aXR5ICogZGVsdGEKCW1vdmVfYW5kX3NsaWRlKCkKCiMjIFNpbXBsZSBzdGVlcmluZzogaWYgYSB3YWxsL2NyYXRlIGlzIHJpZ2h0IGFoZWFkLCBzbGlkZSBhbG9uZyBpdCBpbnN0ZWFkIG9mCiMjIHB1c2hpbmcgaW50byBpdCBmb3JldmVyLiAoQXJlbmEgaXMgb3BlbjsgdGhpcyBjb3ZlcnMgY3JhdGVzIGFuZCBjb3JuZXJzLikKZnVuYyBfYXZvaWRfb2JzdGFjbGVzKGRlc2lyZWQ6IFZlY3RvcjMpIC0+IFZlY3RvcjM6CglpZiBkZXNpcmVkLmxlbmd0aCgpIDwgMC4xOgoJCXJldHVybiBkZXNpcmVkCgl2YXIgZGlyIDo9IGRlc2lyZWQubm9ybWFsaXplZCgpCgl2YXIgZnJvbSA6PSBnbG9iYWxfcG9zaXRpb24gKyBWZWN0b3IzKDAsIDEuMCwgMCkKCXZhciBxdWVyeSA6PSBQaHlzaWNzUmF5UXVlcnlQYXJhbWV0ZXJzM0QuY3JlYXRlKGZyb20sIGZyb20gKyBkaXIgKiAxLjgsIDEsIFtnZXRfcmlkKCldKQoJdmFyIGhpdCA6PSBnZXRfd29ybGRfM2QoKS5kaXJlY3Rfc3BhY2Vfc3RhdGUuaW50ZXJzZWN0X3JheShxdWVyeSkKCWlmIGhpdC5pc19lbXB0eSgpOgoJCXJldHVybiBkZXNpcmVkCgl2YXIgbm9ybWFsOiBWZWN0b3IzID0gaGl0LmdldCgibm9ybWFsIiwgVmVjdG9yMy5VUCkKCW5vcm1hbC55ID0gMC4wCglpZiBub3JtYWwubGVuZ3RoKCkgPCAwLjE6CgkJcmV0dXJuIGRlc2lyZWQKCXZhciBzbGlkZSA6PSBkZXNpcmVkIC0gbm9ybWFsLm5vcm1hbGl6ZWQoKSAqIGRlc2lyZWQuZG90KG5vcm1hbC5ub3JtYWxpemVkKCkpCglpZiBzbGlkZS5sZW5ndGgoKSA8IDAuNToKCQkjIEhlYWQtb246IHBpY2sgYSBzaWRlIGFuZCBnbyBhcm91bmQuCgkJc2xpZGUgPSBWZWN0b3IzKC1kaXIueiwgMCwgZGlyLngpICogbW92ZV9zcGVlZCAqIF9zdHJhZmVfZGlyCglyZXR1cm4gc2xpZGUubm9ybWFsaXplZCgpICogbW92ZV9zcGVlZCBpZiBzbGlkZS5sZW5ndGgoKSA+IG1vdmVfc3BlZWQgZWxzZSBzbGlkZQoKZnVuYyBfc2VwYXJhdGlvbigpIC0+IFZlY3RvcjM6Cgl2YXIgcHVzaCA6PSBWZWN0b3IzLlpFUk8KCWZvciBuIGluIGdldF90cmVlKCkuZ2V0X25vZGVzX2luX2dyb3VwKCJhY3RvcnMiKToKCQlpZiBuID09IHNlbGYgb3Igbm90IChuIGlzIE5vZGUzRCkgb3Igbm90IChuIGFzIE5vZGUzRCkudmlzaWJsZToKCQkJY29udGludWUKCQl2YXIgYXdheSA6PSBnbG9iYWxfcG9zaXRpb24gLSAobiBhcyBOb2RlM0QpLmdsb2JhbF9wb3NpdGlvbgoJCWF3YXkueSA9IDAuMAoJCXZhciBkIDo9IGF3YXkubGVuZ3RoKCkKCQlpZiBkID4gMC4wMSBhbmQgZCA8IDEuNDoKCQkJcHVzaCArPSBhd2F5Lm5vcm1hbGl6ZWQoKSAqICgxLjQgLSBkKSAqIDIuMAoJcmV0dXJuIHB1c2gKCmZ1bmMgX3RoaW5rKCkgLT4gdm9pZDoKCXZhciBub3cgOj0gVGltZS5nZXRfdGlja3NfbXNlYygpIC8gMTAwMC4wCgl2YXIgYmVzdDogTm9kZTNEID0gbnVsbAoJdmFyIGJlc3RfZGlzdCA6PSBwZXJjZXB0aW9uX3JhbmdlCglmb3IgbiBpbiBnZXRfdHJlZSgpLmdldF9ub2Rlc19pbl9ncm91cCgiYWN0b3JzIik6CgkJaWYgbiA9PSBzZWxmIG9yIG5vdCAobiBpcyBOb2RlM0QpIG9yIG5vdCBuLmhhc19tZXRob2QoImdldF90ZWFtIik6CgkJCWNvbnRpbnVlCgkJaWYgaW50KG4uZ2V0X3RlYW0oKSkgPT0gX3RlYW1faWQgb3Igbm90IChuIGFzIE5vZGUzRCkudmlzaWJsZToKCQkJY29udGludWUKCQlpZiBib29sKG4uZ2V0KCJkZWFkIikpOgoJCQljb250aW51ZQoJCXZhciBkIDo9IGdsb2JhbF9wb3NpdGlvbi5kaXN0YW5jZV90bygobiBhcyBOb2RlM0QpLmdsb2JhbF9wb3NpdGlvbikKCQlpZiBkID49IGJlc3RfZGlzdDoKCQkJY29udGludWUKCQlpZiBub3QgX2Nhbl9zZWUobiBhcyBOb2RlM0QsIGQpOgoJCQljb250aW51ZQoJCWJlc3QgPSBuCgkJYmVzdF9kaXN0ID0gZAoJaWYgYmVzdDoKCQlfdGFyZ2V0ID0gYmVzdAoJCV90YXJnZXRfdmlzaWJsZSA9IHRydWUKCQlfbGFzdF9zZWVuX3BvcyA9IGJlc3QuZ2xvYmFsX3Bvc2l0aW9uCgkJX2xhc3Rfc2Vlbl9hdCA9IG5vdwoJCXN0YXRlID0gU3RhdGUuQVRUQUNLIGlmIGJlc3RfZGlzdCA8PSBhdHRhY2tfcmFuZ2UgZWxzZSBTdGF0ZS5DSEFTRQoJCXJldHVybgoJX3RhcmdldF92aXNpYmxlID0gZmFsc2UKCWlmIF90YXJnZXQgYW5kIGlzX2luc3RhbmNlX3ZhbGlkKF90YXJnZXQpIGFuZCBub3cgLSBfbGFzdF9zZWVuX2F0IDw9IG1lbW9yeV90aW1lOgoJCXN0YXRlID0gU3RhdGUuQ0hBU0UgIyBHbyBjaGVjayB0aGUgbGFzdCBzZWVuIHNwb3QsIHRoZW4gZ2l2ZSB1cC4KCQlpZiBnbG9iYWxfcG9zaXRpb24uZGlzdGFuY2VfdG8oX2xhc3Rfc2Vlbl9wb3MpIDwgMS4yOgoJCQlfdGFyZ2V0ID0gbnVsbAoJCQlzdGF0ZSA9IFN0YXRlLlBBVFJPTAoJCQlfcGlja19wYXRyb2xfcG9pbnQoKQoJZWxzZToKCQlfdGFyZ2V0ID0gbnVsbAoJCXN0YXRlID0gU3RhdGUuUEFUUk9MCgkJaWYgZ2xvYmFsX3Bvc2l0aW9uLmRpc3RhbmNlX3RvKF9wYXRyb2xfcG9pbnQpIDwgMC44OgoJCQlfcGlja19wYXRyb2xfcG9pbnQoKQoKZnVuYyBfcGlja19wYXRyb2xfcG9pbnQoKSAtPiB2b2lkOgoJIyBQYXRyb2wgc3RheXMgYXJvdW5kIHRoZSBib3QncyBvd24gc3Bhd24gaW5zdGVhZCBvZiBkcmlmdGluZyBhY3Jvc3MgdGhlIG1hcC4KCXZhciBvZmZzZXQgOj0gVmVjdG9yMyhyYW5kZl9yYW5nZSgtcGF0cm9sX3JhZGl1cywgcGF0cm9sX3JhZGl1cyksIDAsIHJhbmRmX3JhbmdlKC1wYXRyb2xfcmFkaXVzLCBwYXRyb2xfcmFkaXVzKSkKCV9wYXRyb2xfcG9pbnQgPSBfaG9tZSArIG9mZnNldAoJX3BhdHJvbF9wb2ludC54ID0gY2xhbXBmKF9wYXRyb2xfcG9pbnQueCwgLTE4LjAsIDE4LjApCglfcGF0cm9sX3BvaW50LnogPSBjbGFtcGYoX3BhdHJvbF9wb2ludC56LCAtMTguMCwgMTguMCkKCV9wYXRyb2xfcG9pbnQueSA9IF9ob21lLnkKCmZ1bmMgX2Nhbl9zZWUob3RoZXI6IE5vZGUzRCwgZGlzdDogZmxvYXQpIC0+IGJvb2w6CglpZiBkaXN0ID4gcGVyY2VwdGlvbl9yYW5nZToKCQlyZXR1cm4gZmFsc2UKCXZhciB0byA6PSBvdGhlci5nbG9iYWxfcG9zaXRpb24gLSBnbG9iYWxfcG9zaXRpb24KCXRvLnkgPSAwLjAKCWlmIGRpc3QgPiAzLjAgYW5kIHRvLmxlbmd0aCgpID4gMC4wMToKCQl2YXIgZm9yd2FyZCA6PSAtZ2xvYmFsX3RyYW5zZm9ybS5iYXNpcy56CgkJZm9yd2FyZC55ID0gMC4wCgkJdmFyIGFuZ2xlIDo9IHJhZF90b19kZWcoZm9yd2FyZC5ub3JtYWxpemVkKCkuYW5nbGVfdG8odG8ubm9ybWFsaXplZCgpKSkKCQlpZiBhbmdsZSA+IGZvdl9kZWdyZWVzICogMC41OgoJCQlyZXR1cm4gZmFsc2UKCXJldHVybiBfaGFzX2xpbmVfb2Zfc2lnaHQob3RoZXIpCgpmdW5jIF9oYXNfbGluZV9vZl9zaWdodChvdGhlcjogTm9kZTNEKSAtPiBib29sOgoJdmFyIGZyb20gOj0gZ2xvYmFsX3Bvc2l0aW9uICsgVmVjdG9yMygwLCAxLjUsIDApCgl2YXIgdG8gOj0gb3RoZXIuZ2xvYmFsX3Bvc2l0aW9uICsgVmVjdG9yMygwLCAxLjIsIDApCgkjIExheWVyIDEgPSB3b3JsZCBnZW9tZXRyeSwgbGF5ZXIgMiA9IGFjdG9ycy4KCXZhciBxdWVyeSA6PSBQaHlzaWNzUmF5UXVlcnlQYXJhbWV0ZXJzM0QuY3JlYXRlKGZyb20sIHRvLCAxIHwgMiwgW2dldF9yaWQoKV0pCgl2YXIgaGl0IDo9IGdldF93b3JsZF8zZCgpLmRpcmVjdF9zcGFjZV9zdGF0ZS5pbnRlcnNlY3RfcmF5KHF1ZXJ5KQoJaWYgaGl0LmlzX2VtcHR5KCk6CgkJcmV0dXJuIHRydWUKCXJldHVybiBoaXQuZ2V0KCJjb2xsaWRlciIpID09IG90aGVyCgpmdW5jIF9oaXRfY2hhbmNlKGRpc3Q6IGZsb2F0KSAtPiBmbG9hdDoKCSMgQWNjdXJhY3kgZmFsbHMgd2l0aCBkaXN0YW5jZTogfjcwJSBjbG9zZSwgfjMwJSBhdCBhdHRhY2tfcmFuZ2UuCglyZXR1cm4gY2xhbXBmKGJhc2VfaGl0X2NoYW5jZSAtIGRpc3QgKiAwLjAyNSwgMC4xNSwgYmFzZV9oaXRfY2hhbmNlKQoKZnVuYyBfdHJ5X3Nob290KCkgLT4gdm9pZDoKCWlmIF9maXJlX3RpbWVyID4gMC4wOgoJCXJldHVybgoJdmFyIGRpc3QgOj0gZ2xvYmFsX3Bvc2l0aW9uLmRpc3RhbmNlX3RvKF90YXJnZXQuZ2xvYmFsX3Bvc2l0aW9uKQoJaWYgZGlzdCA+IGF0dGFja19yYW5nZSBvciBub3QgX2hhc19saW5lX29mX3NpZ2h0KF90YXJnZXQpOgoJCV90YXJnZXRfdmlzaWJsZSA9IGZhbHNlCgkJcmV0dXJuCglfZmlyZV90aW1lciA9IGZpcmVfaW50ZXJ2YWwKCXZhciBoaXQgOj0gcmFuZGYoKSA8IF9oaXRfY2hhbmNlKGRpc3QpCgl2YXIgZW5kIDo9IF90YXJnZXQuZ2xvYmFsX3Bvc2l0aW9uICsgVmVjdG9yMygwLCAxLjIsIDApCglpZiBub3QgaGl0OgoJCWVuZCArPSBWZWN0b3IzKHJhbmRmX3JhbmdlKC0xLjIsIDEuMiksIHJhbmRmX3JhbmdlKC0wLjQsIDAuOCksIHJhbmRmX3JhbmdlKC0xLjIsIDEuMikpCglfZHJhd190cmFjZXIoZ2xvYmFsX3Bvc2l0aW9uICsgVmVjdG9yMygwLCAxLjQsIDApLCBlbmQpCglpZiBfc2hvdF9zb3VuZDoKCQlfc2hvdF9zb3VuZC5wbGF5KCkKCWlmIGhpdCBhbmQgX3RhcmdldC5oYXNfbWV0aG9kKCJ0YWtlX2RhbWFnZSIpOgoJCV90YXJnZXQuY2FsbCgidGFrZV9kYW1hZ2UiLCBzaG90X2RhbWFnZSwgX3RlYW1faWQpCgpmdW5jIF9kcmF3X3RyYWNlcihmcm9tOiBWZWN0b3IzLCB0bzogVmVjdG9yMykgLT4gdm9pZDoKCWlmIERpc3BsYXlTZXJ2ZXIuZ2V0X25hbWUoKSA9PSAiaGVhZGxlc3MiOgoJCXJldHVybiAjIFZpc3VhbCBvbmx5OyB0aGUgZHVtbXkgcmVuZGVyZXIgY2Fubm90IGRyYXcgcnVudGltZSBtZXNoZXMuCgl2YXIgbGVuZ3RoIDo9IGZyb20uZGlzdGFuY2VfdG8odG8pCglpZiBsZW5ndGggPCAwLjE6CgkJcmV0dXJuCgl2YXIgYm94IDo9IEJveE1lc2gubmV3KCkKCWJveC5zaXplID0gVmVjdG9yMygwLjAzLCAwLjAzLCBsZW5ndGgpCgl2YXIgbWF0IDo9IFN0YW5kYXJkTWF0ZXJpYWwzRC5uZXcoKQoJbWF0LnNoYWRpbmdfbW9kZSA9IEJhc2VNYXRlcmlhbDNELlNIQURJTkdfTU9ERV9VTlNIQURFRAoJbWF0LmFsYmVkb19jb2xvciA9IENvbG9yKDEuMCwgMC44NSwgMC4zKQoJYm94Lm1hdGVyaWFsID0gbWF0Cgl2YXIgbGluZSA6PSBNZXNoSW5zdGFuY2UzRC5uZXcoKQoJbGluZS5tZXNoID0gYm94CglsaW5lLnRvcF9sZXZlbCA9IHRydWUKCWFkZF9jaGlsZChsaW5lKQoJbGluZS5nbG9iYWxfcG9zaXRpb24gPSAoZnJvbSArIHRvKSAqIDAuNQoJbGluZS5sb29rX2F0KHRvLCBWZWN0b3IzLlVQKQoJZ2V0X3RyZWUoKS5jcmVhdGVfdGltZXIoMC4wNikudGltZW91dC5jb25uZWN0KGxpbmUucXVldWVfZnJlZSkK
+# Bot — CharacterBody3D with PATROL/CHASE/ATTACK states.
+# Decisions run on a 10 Hz tick (mobile-friendly), but movement runs every physics
+# frame, so the bot really travels at move_speed. Perception needs line of sight
+# (raycast), a field of view and a max range: no seeing through walls.
+class_name Bot
+extends CharacterBody3D
+
+enum State { IDLE, PATROL, CHASE, ATTACK, DEAD }
+
+@export var move_speed := 4.0
+@export var perception_range := 28.0
+@export var fov_degrees := 110.0
+@export var attack_range := 16.0
+@export var preferred_range := 7.0
+@export var patrol_radius := 8.0
+@export var fire_interval := 0.28
+@export var shot_damage := 14
+## Hit chance at point blank; it falls with distance (see _hit_chance).
+@export var base_hit_chance := 0.7
+@export var memory_time := 3.0
+
+var state: int = State.PATROL
+var health := 100
+var max_health := 100
+var dead := false
+var _team_id := 1
+var _actor_id := -1
+var _target: Node3D
+var _target_visible := false
+var _last_seen_pos := Vector3.ZERO
+var _last_seen_at := -100.0
+var _think_timer := 0.0
+var _fire_timer := 0.0
+var _strafe_dir := 1.0
+var _strafe_timer := 0.0
+var _home := Vector3.ZERO
+var _patrol_point := Vector3.ZERO
+var _saved_collision_layer := 2
+var _shot_sound: AudioStreamPlayer3D
+
+func get_team() -> int: return _team_id
+
+## Called by Main after positioning, so home/patrol start at the real spawn.
+func setup(team_id: int, actor_id: int = -1) -> void:
+	_team_id = team_id
+	_actor_id = actor_id
+	_home = global_position
+	_patrol_point = global_position
+	add_to_group("actors")
+
+func _ready() -> void:
+	_saved_collision_layer = collision_layer
+	if _home == Vector3.ZERO:
+		_home = global_position
+		_patrol_point = global_position
+	_shot_sound = AudioStreamPlayer3D.new()
+	_shot_sound.stream = load("res://assets/sounds/smg.wav")
+	_shot_sound.max_distance = 40.0
+	add_child(_shot_sound)
+
+func take_damage(amount: int, attacker_team: int = -1) -> void:
+	if dead or health <= 0:
+		return
+	if attacker_team == _team_id:
+		return # No friendly fire.
+	health = max(0, health - amount)
+	if health <= 0:
+		die(attacker_team if attacker_team >= 0 else 1 - _team_id)
+
+func die(attacker_team: int) -> void:
+	if dead:
+		return
+	dead = true
+	state = State.DEAD
+	visible = false
+	set_collision_layer(0)
+	velocity = Vector3.ZERO
+	_target = null
+	_target_visible = false
+	var gm := get_node_or_null("/root/GameManager")
+	if gm and gm.has_method("on_actor_died"):
+		gm.on_actor_died(_actor_id, attacker_team, self)
+
+## Restore the bot at a spawn point (called by GameManager after respawn_time).
+func respawn(spawn_position: Vector3) -> void:
+	global_position = spawn_position
+	_home = spawn_position
+	_patrol_point = spawn_position
+	velocity = Vector3.ZERO
+	health = max_health
+	dead = false
+	state = State.PATROL
+	visible = true
+	set_collision_layer(_saved_collision_layer)
+	_target = null
+	_target_visible = false
+	rotation.y = -PI / 2.0 if spawn_position.x < 0.0 else PI / 2.0
+
+func _physics_process(delta: float) -> void:
+	if dead:
+		return
+	_think_timer -= delta
+	if _think_timer <= 0.0:
+		_think_timer = 0.1 # 10 Hz decisions; movement below is every frame.
+		_think()
+	_fire_timer -= delta
+	_move(delta)
+	if state == State.ATTACK and _target_visible and _target and is_instance_valid(_target):
+		_try_shoot()
+
+func _move(delta: float) -> void:
+	var goal := _patrol_point
+	var stop_distance := 0.6
+	if state == State.CHASE:
+		goal = _last_seen_pos
+	elif state == State.ATTACK and _target and is_instance_valid(_target):
+		goal = _target.global_position
+		stop_distance = preferred_range
+	var to := goal - global_position
+	to.y = 0.0
+	var dist := to.length()
+	var desired := Vector3.ZERO
+	if dist > stop_distance:
+		desired = to.normalized() * move_speed
+	elif state == State.ATTACK and _target_visible:
+		# Strafe sideways at combat range instead of pushing into the player.
+		_strafe_timer -= delta
+		if _strafe_timer <= 0.0:
+			_strafe_timer = randf_range(0.8, 1.6)
+			_strafe_dir = -_strafe_dir
+		var side := Vector3(-to.z, 0, to.x).normalized() if dist > 0.01 else Vector3.RIGHT
+		desired = side * _strafe_dir * move_speed * 0.55
+	desired = _avoid_obstacles(desired)
+	desired += _separation()
+	velocity.x = desired.x
+	velocity.z = desired.z
+	# Face movement, or the target while attacking.
+	var face := to
+	if state == State.ATTACK and _target and is_instance_valid(_target):
+		face = _target.global_position - global_position
+		face.y = 0.0
+	if face.length() > 0.1:
+		var target_yaw := atan2(-face.x, -face.z)
+		rotation.y = lerp_angle(rotation.y, target_yaw, clampf(delta * 8.0, 0.0, 1.0))
+	var gravity := float(ProjectSettings.get_setting("physics/3d/default_gravity", 9.8))
+	if is_on_floor():
+		if velocity.y < 0.0:
+			velocity.y = 0.0
+	else:
+		velocity.y -= gravity * delta
+	move_and_slide()
+
+## Simple steering: if a wall/crate is right ahead, slide along it instead of
+## pushing into it forever. (Arena is open; this covers crates and corners.)
+func _avoid_obstacles(desired: Vector3) -> Vector3:
+	if desired.length() < 0.1:
+		return desired
+	var dir := desired.normalized()
+	var from := global_position + Vector3(0, 1.0, 0)
+	var query := PhysicsRayQueryParameters3D.create(from, from + dir * 1.8, 1, [get_rid()])
+	var hit := get_world_3d().direct_space_state.intersect_ray(query)
+	if hit.is_empty():
+		return desired
+	var normal: Vector3 = hit.get("normal", Vector3.UP)
+	normal.y = 0.0
+	if normal.length() < 0.1:
+		return desired
+	var slide := desired - normal.normalized() * desired.dot(normal.normalized())
+	if slide.length() < 0.5:
+		# Head-on: pick a side and go around.
+		slide = Vector3(-dir.z, 0, dir.x) * move_speed * _strafe_dir
+	return slide.normalized() * move_speed if slide.length() > move_speed else slide
+
+func _separation() -> Vector3:
+	var push := Vector3.ZERO
+	for n in get_tree().get_nodes_in_group("actors"):
+		if n == self or not (n is Node3D) or not (n as Node3D).visible:
+			continue
+		var away := global_position - (n as Node3D).global_position
+		away.y = 0.0
+		var d := away.length()
+		if d > 0.01 and d < 1.4:
+			push += away.normalized() * (1.4 - d) * 2.0
+	return push
+
+func _think() -> void:
+	var now := Time.get_ticks_msec() / 1000.0
+	var best: Node3D = null
+	var best_dist := perception_range
+	for n in get_tree().get_nodes_in_group("actors"):
+		if n == self or not (n is Node3D) or not n.has_method("get_team"):
+			continue
+		if int(n.get_team()) == _team_id or not (n as Node3D).visible:
+			continue
+		if bool(n.get("dead")):
+			continue
+		var d := global_position.distance_to((n as Node3D).global_position)
+		if d >= best_dist:
+			continue
+		if not _can_see(n as Node3D, d):
+			continue
+		best = n
+		best_dist = d
+	if best:
+		_target = best
+		_target_visible = true
+		_last_seen_pos = best.global_position
+		_last_seen_at = now
+		state = State.ATTACK if best_dist <= attack_range else State.CHASE
+		return
+	_target_visible = false
+	if _target and is_instance_valid(_target) and now - _last_seen_at <= memory_time:
+		state = State.CHASE # Go check the last seen spot, then give up.
+		if global_position.distance_to(_last_seen_pos) < 1.2:
+			_target = null
+			state = State.PATROL
+			_pick_patrol_point()
+	else:
+		_target = null
+		state = State.PATROL
+		if global_position.distance_to(_patrol_point) < 0.8:
+			_pick_patrol_point()
+
+func _pick_patrol_point() -> void:
+	# Patrol stays around the bot's own spawn instead of drifting across the map.
+	var offset := Vector3(randf_range(-patrol_radius, patrol_radius), 0, randf_range(-patrol_radius, patrol_radius))
+	_patrol_point = _home + offset
+	_patrol_point.x = clampf(_patrol_point.x, -18.0, 18.0)
+	_patrol_point.z = clampf(_patrol_point.z, -18.0, 18.0)
+	_patrol_point.y = _home.y
+
+func _can_see(other: Node3D, dist: float) -> bool:
+	if dist > perception_range:
+		return false
+	var to := other.global_position - global_position
+	to.y = 0.0
+	if dist > 3.0 and to.length() > 0.01:
+		var forward := -global_transform.basis.z
+		forward.y = 0.0
+		var angle := rad_to_deg(forward.normalized().angle_to(to.normalized()))
+		if angle > fov_degrees * 0.5:
+			return false
+	return _has_line_of_sight(other)
+
+func _has_line_of_sight(other: Node3D) -> bool:
+	var from := global_position + Vector3(0, 1.5, 0)
+	var to := other.global_position + Vector3(0, 1.2, 0)
+	# Layer 1 = world geometry, layer 2 = actors.
+	var query := PhysicsRayQueryParameters3D.create(from, to, 1 | 2, [get_rid()])
+	var hit := get_world_3d().direct_space_state.intersect_ray(query)
+	if hit.is_empty():
+		return true
+	return hit.get("collider") == other
+
+func _hit_chance(dist: float) -> float:
+	# Accuracy falls with distance: ~70% close, ~30% at attack_range.
+	return clampf(base_hit_chance - dist * 0.025, 0.15, base_hit_chance)
+
+func _try_shoot() -> void:
+	if _fire_timer > 0.0:
+		return
+	var dist := global_position.distance_to(_target.global_position)
+	if dist > attack_range or not _has_line_of_sight(_target):
+		_target_visible = false
+		return
+	_fire_timer = fire_interval
+	var hit := randf() < _hit_chance(dist)
+	var end := _target.global_position + Vector3(0, 1.2, 0)
+	if not hit:
+		end += Vector3(randf_range(-1.2, 1.2), randf_range(-0.4, 0.8), randf_range(-1.2, 1.2))
+	_draw_tracer(global_position + Vector3(0, 1.4, 0), end)
+	if _shot_sound:
+		_shot_sound.play()
+	if hit and _target.has_method("take_damage"):
+		_target.call("take_damage", shot_damage, _team_id)
+
+func _draw_tracer(from: Vector3, to: Vector3) -> void:
+	if DisplayServer.get_name() == "headless":
+		return # Visual only; the dummy renderer cannot draw runtime meshes.
+	var length := from.distance_to(to)
+	if length < 0.1:
+		return
+	var box := BoxMesh.new()
+	box.size = Vector3(0.03, 0.03, length)
+	var mat := StandardMaterial3D.new()
+	mat.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	mat.albedo_color = Color(1.0, 0.85, 0.3)
+	box.material = mat
+	var line := MeshInstance3D.new()
+	line.mesh = box
+	line.top_level = true
+	add_child(line)
+	line.global_position = (from + to) * 0.5
+	line.look_at(to, Vector3.UP)
+	get_tree().create_timer(0.06).timeout.connect(line.queue_free)
