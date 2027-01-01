@@ -1,6 +1,6 @@
 # Changelog
 
-## Não lançado
+## 1.1.0 — 2027-01-01
 - Morte, placar e respawn ligados de ponta a ponta (jogador e bots renascem em 3s, placar conta nos dois sentidos, kill feed e tela de vitória).
 - Bots: movimento contínuo na velocidade certa, patrulha perto do próprio spawn, desvio de crates/paredes, separação entre bots e strafe em combate.
 - Bots: percepção com linha de visão, campo de visão e alcance máximo; tiro com cadência, precisão que cai com a distância, tracer e som.
