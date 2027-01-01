@@ -1,1 +1,36 @@
-IyBXZWFwb24gbm9kZSAoTm9kZTNEKSDigJQgb25lIGluc3RhbmNlIHBlciB3ZWFwb24sIGRhdGEgZnJvbSBXZWFwb25EYXRhIHJlc291cmNlLgpjbGFzc19uYW1lIFdlYXBvbgpleHRlbmRzIE5vZGUzRAoKQGV4cG9ydCB2YXIgd2VhcG9uX2RhdGE6IFJlc291cmNlCnZhciBfYW1tbyA6PSAwCnZhciBfY29vbGRvd24gOj0gMC4wCgpmdW5jIF9yZWFkeSgpIC0+IHZvaWQ6CglpZiB3ZWFwb25fZGF0YSBhbmQgd2VhcG9uX2RhdGEuZ2V0KCJhbW1vX21heCIpIGlmIHdlYXBvbl9kYXRhIGVsc2UgMTIgPiAwOgoJCV9hbW1vID0gaW50KHdlYXBvbl9kYXRhLmFtbW9fbWF4KQpmdW5jIGZpcmUob3duZXI6IE5vZGUzRCwgZnJvbV9jYW1lcmE6IENhbWVyYTNEKSAtPiBib29sOgoJaWYgbm90IHdlYXBvbl9kYXRhIG9yIF9jb29sZG93biA+IDAuMDogcmV0dXJuIGZhbHNlCgl2YXIgbWF4X2FtbW8gOj0gaW50KHdlYXBvbl9kYXRhLmdldCgiYW1tb19tYXgiKSBpZiB3ZWFwb25fZGF0YSBlbHNlIDEyKQoJaWYgbWF4X2FtbW8gPiAwIGFuZCBfYW1tbyA8PSAwOiByZXR1cm4gZmFsc2UKCV9jb29sZG93biA9IGZsb2F0KHdlYXBvbl9kYXRhLmdldCgiZmlyZV9yYXRlIikgaWYgd2VhcG9uX2RhdGEgZWxzZSAwLjI1KQoJaWYgbWF4X2FtbW8gPiAwOiBfYW1tbyAtPSAxCgkjIEhpdHNjYW46IHJheSBmcm9tIGNhbWVyYSBmb3J3YXJkOyBtZWxlZSAoa25pZmUpIHVzZXMgc2hvcnQgcmFuZ2UuCgl2YXIgb3JpZ2luIDo9IGZyb21fY2FtZXJhLmdsb2JhbF9wb3NpdGlvbiBpZiBmcm9tX2NhbWVyYSBlbHNlIGdsb2JhbF9wb3NpdGlvbgoJdmFyIGRpcjogVmVjdG9yMyA9IC1mcm9tX2NhbWVyYS5nbG9iYWxfdHJhbnNmb3JtLmJhc2lzLnogaWYgZnJvbV9jYW1lcmEgZWxzZSAtZ2xvYmFsX3RyYW5zZm9ybS5iYXNpcy56Cgl2YXIgZGlzdCA6PSBmbG9hdCh3ZWFwb25fZGF0YS5nZXQoInJhbmdlIikgaWYgd2VhcG9uX2RhdGEgZWxzZSA2MC4wKSBpZiB3ZWFwb25fZGF0YS5oYXNfbWV0aG9kKCJnZXQiKSBlbHNlIDYwLjAKCWRpc3QgPSAyLjUgaWYgbm90IGJvb2wod2VhcG9uX2RhdGEuZ2V0KCJoaXRzY2FuIikgaWYgd2VhcG9uX2RhdGEgZWxzZSB0cnVlKSBlbHNlIGRpc3QKCXZhciBzcGFjZSA6PSBnZXRfd29ybGRfM2QoKS5kaXJlY3Rfc3BhY2Vfc3RhdGUKCXZhciBleGNsdWRlOiBBcnJheVtSSURdID0gW293bmVyLmdldF9yaWQoKV0gaWYgb3duZXIgaXMgQ29sbGlzaW9uT2JqZWN0M0QgZWxzZSBbXQoJdmFyIGhpdCA6PSBQaHlzaWNzUmF5UXVlcnlQYXJhbWV0ZXJzM0QuY3JlYXRlKG9yaWdpbiwgb3JpZ2luICsgZGlyICogZGlzdCwgMHhGRkZGRkZGRiwgZXhjbHVkZSkKCWhpdC5jb2xsaXNpb25fbWFzayA9IDcgIyBXb3JsZCtQbGF5ZXIrRW5lbXkgbGF5ZXJzICgxfDJ8NCkKCXZhciByZXMgOj0gc3BhY2UuaW50ZXJzZWN0X3JheShoaXQpCglpZiByZXMgYW5kIHJlcy5oYXMoImNvbGxpZGVyIikgYW5kIHJlc1siY29sbGlkZXIiXS5oYXNfbWV0aG9kKCJ0YWtlX2RhbWFnZSIpOgoJCXJlc1siY29sbGlkZXIiXS50YWtlX2RhbWFnZShpbnQod2VhcG9uX2RhdGEuZ2V0KCJkYW1hZ2UiKSBpZiB3ZWFwb25fZGF0YSBlbHNlIDM0KSwgb3duZXIuZ2V0X3RlYW0oKSBpZiBvd25lci5oYXNfbWV0aG9kKCJnZXRfdGVhbSIpIGVsc2UgMCkKCXJldHVybiB0cnVlCmZ1bmMgcmVsb2FkKCkgLT4gdm9pZDoKCWlmIHdlYXBvbl9kYXRhIGFuZCBpbnQod2VhcG9uX2RhdGEuZ2V0KCJhbW1vX21heCIpIGlmIHdlYXBvbl9kYXRhIGVsc2UgMTIpID4gMDoKCQlfYW1tbyA9IGludCh3ZWFwb25fZGF0YS5hbW1vX21heCkKZnVuYyBhbW1vKCkgLT4gaW50OiByZXR1cm4gX2FtbW8KZnVuYyBfcHJvY2VzcyhkZWx0YTogZmxvYXQpIC0+IHZvaWQ6CglpZiBfY29vbGRvd24gPiAwLjA6IF9jb29sZG93biAtPSBkZWx0YQo=
+# Weapon node (Node3D) — one instance per weapon, data from WeaponData resource.
+class_name Weapon
+extends Node3D
+
+@export var weapon_data: Resource
+var _ammo := 0
+var _cooldown := 0.0
+
+func _ready() -> void:
+	if weapon_data and weapon_data.get("ammo_max") if weapon_data else 12 > 0:
+		_ammo = int(weapon_data.ammo_max)
+func fire(owner: Node3D, from_camera: Camera3D) -> bool:
+	if not weapon_data or _cooldown > 0.0: return false
+	var max_ammo := int(weapon_data.get("ammo_max") if weapon_data else 12)
+	if max_ammo > 0 and _ammo <= 0: return false
+	_cooldown = float(weapon_data.get("fire_rate") if weapon_data else 0.25)
+	if max_ammo > 0: _ammo -= 1
+	# Hitscan: ray from camera forward; melee (knife) uses short range.
+	var origin := from_camera.global_position if from_camera else global_position
+	var dir: Vector3 = -from_camera.global_transform.basis.z if from_camera else -global_transform.basis.z
+	var dist := float(weapon_data.get("range") if weapon_data else 60.0) if weapon_data.has_method("get") else 60.0
+	dist = 2.5 if not bool(weapon_data.get("hitscan") if weapon_data else true) else dist
+	var space := get_world_3d().direct_space_state
+	var exclude: Array[RID] = [owner.get_rid()] if owner is CollisionObject3D else []
+	var hit := PhysicsRayQueryParameters3D.create(origin, origin + dir * dist, 0xFFFFFFFF, exclude)
+	hit.collision_mask = 7 # World+Player+Enemy layers (1|2|4)
+	var res := space.intersect_ray(hit)
+	if res and res.has("collider") and res["collider"].has_method("take_damage"):
+		res["collider"].take_damage(int(weapon_data.get("damage") if weapon_data else 34), owner.get_team() if owner.has_method("get_team") else 0)
+	return true
+func reload() -> void:
+	if weapon_data and int(weapon_data.get("ammo_max") if weapon_data else 12) > 0:
+		_ammo = int(weapon_data.ammo_max)
+func ammo() -> int: return _ammo
+func _process(delta: float) -> void:
+	if _cooldown > 0.0: _cooldown -= delta
