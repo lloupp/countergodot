@@ -7,8 +7,8 @@ extends Node
 signal update_available(latest_code: int, latest_name: String)
 signal update_checked(latest_code: int, is_newer: bool)
 
-const VERSION_CODE := 2
-const VERSION_NAME := "1.0.1"
+const VERSION_CODE := 3
+const VERSION_NAME := "1.1.0"
 ## Edit these two URLs to your real repo / release page.
 const CHECK_URL := "https://raw.githubusercontent.com/lloupp/countergodot/main/version.json"
 const DOWNLOAD_URL := "https://github.com/lloupp/countergodot/releases/latest"
