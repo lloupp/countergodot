@@ -31,6 +31,7 @@ var _humans_entries: Array[Dictionary] = []
 var _roster: Array[Dictionary] = []
 # Spawn markers per team, populated from the level via register_spawns().
 var _spawns: Array = [[], [] ]        # indexed by Team enum value.
+var _respawning: Dictionary = {}      # victim node -> true, guards duplicate respawns.
 
 
 func is_match_over() -> bool:
@@ -120,7 +121,16 @@ func register_kill(attacker_team_id: int, victim_node: Node, friendly_fire := fa
 	else:
 		score[attacker_team_id] += 1
 
+	score_changed.emit(attacker_team_id)
+	player_died.emit(attacker_team_id, victim_team_id, victim_node)
 	match_over_detected(victim_node)
+
+
+## Single entry point for every death (player or bot): score + respawn together,
+## so a kill always counts and the victim always comes back.
+func on_actor_died(actor_id: int, attacker_team_id: int, victim_node: Node) -> void:
+	register_kill(attacker_team_id, victim_node)
+	request_respawn(actor_id, victim_node)
 
 
 func match_over_detected(_victim_node: Node = null) -> void:
@@ -150,27 +160,36 @@ func init_match_self(name: String, team_id := Team.BLUE) -> void:
 ## Schedule a respawn for the node owned by this actor. Runs locally on every machine so
 ## both peers return their copy to the same spot at the same time (ids are identical).
 func request_respawn(actor_id: int, victim_node: Node) -> void:
+	if victim_node == null or _respawning.has(victim_node):
+		return
+	_respawning[victim_node] = true
 	var team := team_of(victim_node)
 
 	await get_tree().create_timer(respawn_time).timeout
+	_respawning.erase(victim_node)
 	_spawn_actor(actor_id, team, victim_node)
 
 
 func _spawn_actor(actor_id: int, team_id: int, victim_node: Node) -> void:
-	if not is_instance_valid(victim_node) or not victim_node.is_in_tree():
+	if not is_instance_valid(victim_node) or not victim_node.is_inside_tree():
 		return
 
 	var markers: Array = _spawns[team_id]
-	if markers.is_empty() or markers.size() == 0:
-		return
-
-	# Deterministic marker selection based on actor id — identical across machines.
-	var size: int = markers.size()
-	var rot := respawn_rotation(team_id)
-	var idx: int = 0 if size <= 1 else (actor_id + rot) % size
-	var marker: Node3D = markers[idx]
-	if is_instance_valid(marker):
-		victim_node.global_position = marker.global_position
+	var spawn_position := Vector3(-14.0 if team_id == TEAM_BLUE else 14.0, 1.2, 0.0)
+	if not markers.is_empty():
+		# Deterministic marker selection based on actor id — identical across machines.
+		var size: int = markers.size()
+		var rot := respawn_rotation(team_id)
+		var idx: int = 0 if size <= 1 else (actor_id + rot) % size
+		var marker: Node3D = markers[idx]
+		if is_instance_valid(marker):
+			spawn_position = marker.global_position
+	# The actor restores itself: health, visibility, collision and state.
+	if victim_node.has_method("respawn"):
+		victim_node.call("respawn", spawn_position)
+	elif victim_node is Node3D:
+		(victim_node as Node3D).global_position = spawn_position
+		(victim_node as Node3D).visible = true
 
 
 # ---------------------------------------------------------------------------

@@ -41,9 +41,6 @@ keyboard/wrap_when_enabled = true
 
 physics/common/physics_ticks_per_second = 30
 
-[physics]
-physics/common/physics_ticks_per_second = 30
-
 [layer_names]
 2d_physics/layer_1="World"
 3d_physics/layer_1="World"

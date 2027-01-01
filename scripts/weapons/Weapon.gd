@@ -21,7 +21,8 @@ func fire(owner: Node3D, from_camera: Camera3D) -> bool:
 	var dist := float(weapon_data.get("range") if weapon_data else 60.0) if weapon_data.has_method("get") else 60.0
 	dist = 2.5 if not bool(weapon_data.get("hitscan") if weapon_data else true) else dist
 	var space := get_world_3d().direct_space_state
-	var hit := PhysicsRayQueryParameters3D.create(origin, origin + dir * dist, 0xFFFFFFFF, [owner])
+	var exclude: Array[RID] = [owner.get_rid()] if owner is CollisionObject3D else []
+	var hit := PhysicsRayQueryParameters3D.create(origin, origin + dir * dist, 0xFFFFFFFF, exclude)
 	hit.collision_mask = 7 # World+Player+Enemy layers (1|2|4)
 	var res := space.intersect_ray(hit)
 	if res and res.has("collider") and res["collider"].has_method("take_damage"):
