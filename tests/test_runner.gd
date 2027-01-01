@@ -1,1 +1,85 @@
-ZXh0ZW5kcyBOb2RlCgp2YXIgX29rIDo9IHRydWUKCmZ1bmMgX2NoZWNrKGNvbmQ6IGJvb2wsIG5hbWU6IFN0cmluZykgLT4gdm9pZDoKCWlmIG5vdCBjb25kOgoJCV9vayA9IGZhbHNlCgkJcHJpbnRlcnIobmFtZSwgIiBGQUlMIikKCWVsc2U6CgkJcHJpbnQobmFtZSwgIiBPSyIpCgpmdW5jIF9yZWFkeSgpIC0+IHZvaWQ6CgkjIFQ1OiBzY29yZSBpbmNyZW1lbnQKCUdhbWVNYW5hZ2VyLnNjb3JlID0gWzAsIDBdCgl2YXIgZHVtbXkgPSBOb2RlLm5ldygpCglhZGRfY2hpbGQoZHVtbXkpCglHYW1lTWFuYWdlci5yZWdpc3Rlcl9raWxsKDAsIGR1bW15KSAjIHRlYW1fb2YgZGVmYXVsdCBSRUQ9MSAhPSBCTFVFIC0+ICsxCglfY2hlY2soR2FtZU1hbmFnZXIuc2NvcmVbMF0gPT0gMSwgIlQ1IHNjb3JlIikKCSMgVDg6IElucHV0TWFuYWdlciB0b3VjaCBxdWV1ZQoJSW5wdXRNYW5hZ2VyLnNldF9tb3ZlKFZlY3RvcjIoMC41LCAtMC41KSkKCV9jaGVjayhJbnB1dE1hbmFnZXIubW92ZV9pbnB1dCgpID09IFZlY3RvcjIoMC41LCAtMC41KSwgIlQ4IGlucHV0IHF1ZXVlIikKCUlucHV0TWFuYWdlci5zZXRfbW92ZShWZWN0b3IyLlpFUk8pCgoJIyBBcmVuYSBmbG9vciArIHNwYXduIG1hcmtlcnMgc28gcGh5c2ljcy9yZXNwYXduIGJlaGF2ZSBsaWtlIGEgbWF0Y2guCgl2YXIgZmxvb3JfYm9keSA6PSBTdGF0aWNCb2R5M0QubmV3KCkKCWZsb29yX2JvZHkuY29sbGlzaW9uX2xheWVyID0gMQoJdmFyIGZsb29yX3NoYXBlIDo9IENvbGxpc2lvblNoYXBlM0QubmV3KCkKCXZhciBib3ggOj0gQm94U2hhcGUzRC5uZXcoKQoJYm94LnNpemUgPSBWZWN0b3IzKDYwLCAxLCA2MCkKCWZsb29yX3NoYXBlLnNoYXBlID0gYm94CglmbG9vcl9ib2R5LmFkZF9jaGlsZChmbG9vcl9zaGFwZSkKCWZsb29yX2JvZHkucG9zaXRpb24gPSBWZWN0b3IzKDAsIC0wLjUsIDApCglhZGRfY2hpbGQoZmxvb3JfYm9keSkKCWZvciB0ZWFtX2lkIGluIFswLCAxXToKCQl2YXIgbWFya2VyIDo9IE1hcmtlcjNELm5ldygpCgkJbWFya2VyLnBvc2l0aW9uID0gVmVjdG9yMygtMTQgaWYgdGVhbV9pZCA9PSAwIGVsc2UgMTQsIDEuMiwgMCkKCQlhZGRfY2hpbGQobWFya2VyKQoJCUdhbWVNYW5hZ2VyLnJlZ2lzdGVyX3NwYXducyh0ZWFtX2lkLCBbbWFya2VyXSkKCUdhbWVNYW5hZ2VyLnJlc3Bhd25fdGltZSA9IDAuMgoJR2FtZU1hbmFnZXIuc2NvcmUgPSBbMCwgMF0KCgkjIERlYXRoIC0+IHNjb3JlIC0+IHJlc3Bhd24sIGZvciBhIGJvdCBraWxsZWQgYnkgQkxVRSBhbmQgdGhlIHBsYXllciBraWxsZWQgYnkgUkVELgoJdmFyIGJvdCA9IHByZWxvYWQoInJlczovL3NjZW5lcy9Cb3QudHNjbiIpLmluc3RhbnRpYXRlKCkKCWFkZF9jaGlsZChib3QpCglib3QuZ2xvYmFsX3Bvc2l0aW9uID0gVmVjdG9yMygxNCwgMS4yLCAwKQoJYm90LnNldHVwKDEsIDQpCgl2YXIgcGxheWVyID0gcHJlbG9hZCgicmVzOi8vc2NlbmVzL1BsYXllci50c2NuIikuaW5zdGFudGlhdGUoKQoJYWRkX2NoaWxkKHBsYXllcikKCXBsYXllci5nbG9iYWxfcG9zaXRpb24gPSBWZWN0b3IzKC0xNCwgMS4yLCAwKQoJcGxheWVyLnNldHVwKDEsIDAsIHRydWUpCglhd2FpdCBnZXRfdHJlZSgpLnBoeXNpY3NfZnJhbWUKCWF3YWl0IGdldF90cmVlKCkucGh5c2ljc19mcmFtZQoJYm90LnRha2VfZGFtYWdlKDk5OSwgMCkKCWJvdC50YWtlX2RhbWFnZSg5OTksIDApICMgcmVwZWF0ZWQgZGFtYWdlIG11c3Qgbm90IGRvdWJsZS1jb3VudCB0aGUga2lsbAoJX2NoZWNrKEdhbWVNYW5hZ2VyLnNjb3JlWzBdID09IDEgYW5kIG5vdCBib3QudmlzaWJsZSwgIlQ5IGJvdCBkZWF0aCBzY29yZXMgb25jZSIpCglwbGF5ZXIudGFrZV9kYW1hZ2UoOTk5LCAxKQoJX2NoZWNrKEdhbWVNYW5hZ2VyLnNjb3JlWzFdID09IDEgYW5kIHBsYXllci5kZWFkLCAiVDEwIHBsYXllciBkZWF0aCBzY29yZXMiKQoJYXdhaXQgZ2V0X3RyZWUoKS5jcmVhdGVfdGltZXIoMC42KS50aW1lb3V0CglfY2hlY2soYm90LnZpc2libGUgYW5kIGJvdC5oZWFsdGggPT0gYm90Lm1heF9oZWFsdGggYW5kIG5vdCBib3QuZGVhZCwgIlQxMSBib3QgcmVzcGF3bmVkIHJlc3RvcmVkIikKCV9jaGVjayhwbGF5ZXIudmlzaWJsZSBhbmQgcGxheWVyLmhlYWx0aCA9PSBwbGF5ZXIubWF4X2hlYWx0aCBhbmQgbm90IHBsYXllci5kZWFkLCAiVDEyIHBsYXllciByZXNwYXduZWQgcmVzdG9yZWQiKQoJX2NoZWNrKGFic2YocGxheWVyLmdsb2JhbF9wb3NpdGlvbi54ICsgMTQuMCkgPCAyLjAsICJUMTMgcGxheWVyIHJlc3Bhd25lZCBhdCBvd24gc3Bhd24iKQoKCSMgQm90IHBlcmNlcHRpb246IHdhbGwgYmxvY2tzIHNpZ2h0LCBvcGVuIGdyb3VuZCBkb2VzIG5vdDsgYWNjdXJhY3kgZmFsbHMgd2l0aCByYW5nZS4KCWJvdC5nbG9iYWxfcG9zaXRpb24gPSBWZWN0b3IzKDAsIDEuMiwgMCkKCWJvdC5yb3RhdGlvbi55ID0gLVBJIC8gMi4wICMgZmFjZSArWAoJcGxheWVyLmdsb2JhbF9wb3NpdGlvbiA9IFZlY3RvcjMoOCwgMS4yLCAwKQoJYXdhaXQgZ2V0X3RyZWUoKS5waHlzaWNzX2ZyYW1lCglhd2FpdCBnZXRfdHJlZSgpLnBoeXNpY3NfZnJhbWUKCV9jaGVjayhib3QuX2Nhbl9zZWUocGxheWVyLCA4LjApLCAiVDE0IGJvdCBzZWVzIGV4cG9zZWQgZW5lbXkiKQoJdmFyIHdhbGwgOj0gU3RhdGljQm9keTNELm5ldygpCgl3YWxsLmNvbGxpc2lvbl9sYXllciA9IDEKCXZhciB3YWxsX3NoYXBlIDo9IENvbGxpc2lvblNoYXBlM0QubmV3KCkKCXZhciB3YWxsX2JveCA6PSBCb3hTaGFwZTNELm5ldygpCgl3YWxsX2JveC5zaXplID0gVmVjdG9yMygxLCA0LCA2KQoJd2FsbF9zaGFwZS5zaGFwZSA9IHdhbGxfYm94Cgl3YWxsLmFkZF9jaGlsZCh3YWxsX3NoYXBlKQoJd2FsbC5wb3NpdGlvbiA9IFZlY3RvcjMoNCwgMiwgMCkKCWFkZF9jaGlsZCh3YWxsKQoJYXdhaXQgZ2V0X3RyZWUoKS5waHlzaWNzX2ZyYW1lCglhd2FpdCBnZXRfdHJlZSgpLnBoeXNpY3NfZnJhbWUKCV9jaGVjayhub3QgYm90Ll9jYW5fc2VlKHBsYXllciwgOC4wKSwgIlQxNSB3YWxsIGJsb2NrcyBib3Qgc2lnaHQiKQoJX2NoZWNrKGJvdC5faGl0X2NoYW5jZSgyLjApID4gYm90Ll9oaXRfY2hhbmNlKDE0LjApLCAiVDE2IGFjY3VyYWN5IGZhbGxzIHdpdGggZGlzdGFuY2UiKQoKCXByaW50KCJURVNUUyBQQVNTIiBpZiBfb2sgZWxzZSAiVEVTVFMgRkFJTCIpCglnZXRfdHJlZSgpLnF1aXQoMCBpZiBfb2sgZWxzZSAxKQo=
+extends Node
+
+var _ok := true
+
+func _check(cond: bool, name: String) -> void:
+	if not cond:
+		_ok = false
+		printerr(name, " FAIL")
+	else:
+		print(name, " OK")
+
+func _ready() -> void:
+	# T5: score increment
+	GameManager.score = [0, 0]
+	var dummy = Node.new()
+	add_child(dummy)
+	GameManager.register_kill(0, dummy) # team_of default RED=1 != BLUE -> +1
+	_check(GameManager.score[0] == 1, "T5 score")
+	# T8: InputManager touch queue
+	InputManager.set_move(Vector2(0.5, -0.5))
+	_check(InputManager.move_input() == Vector2(0.5, -0.5), "T8 input queue")
+	InputManager.set_move(Vector2.ZERO)
+
+	# Arena floor + spawn markers so physics/respawn behave like a match.
+	var floor_body := StaticBody3D.new()
+	floor_body.collision_layer = 1
+	var floor_shape := CollisionShape3D.new()
+	var box := BoxShape3D.new()
+	box.size = Vector3(60, 1, 60)
+	floor_shape.shape = box
+	floor_body.add_child(floor_shape)
+	floor_body.position = Vector3(0, -0.5, 0)
+	add_child(floor_body)
+	for team_id in [0, 1]:
+		var marker := Marker3D.new()
+		marker.position = Vector3(-14 if team_id == 0 else 14, 1.2, 0)
+		add_child(marker)
+		GameManager.register_spawns(team_id, [marker])
+	GameManager.respawn_time = 0.2
+	GameManager.score = [0, 0]
+
+	# Death -> score -> respawn, for a bot killed by BLUE and the player killed by RED.
+	var bot = preload("res://scenes/Bot.tscn").instantiate()
+	add_child(bot)
+	bot.global_position = Vector3(14, 1.2, 0)
+	bot.setup(1, 4)
+	var player = preload("res://scenes/Player.tscn").instantiate()
+	add_child(player)
+	player.global_position = Vector3(-14, 1.2, 0)
+	player.setup(1, 0, true)
+	await get_tree().physics_frame
+	await get_tree().physics_frame
+	bot.take_damage(999, 0)
+	bot.take_damage(999, 0) # repeated damage must not double-count the kill
+	_check(GameManager.score[0] == 1 and not bot.visible, "T9 bot death scores once")
+	player.take_damage(999, 1)
+	_check(GameManager.score[1] == 1 and player.dead, "T10 player death scores")
+	await get_tree().create_timer(0.6).timeout
+	_check(bot.visible and bot.health == bot.max_health and not bot.dead, "T11 bot respawned restored")
+	_check(player.visible and player.health == player.max_health and not player.dead, "T12 player respawned restored")
+	_check(absf(player.global_position.x + 14.0) < 2.0, "T13 player respawned at own spawn")
+
+	# Bot perception: wall blocks sight, open ground does not; accuracy falls with range.
+	bot.global_position = Vector3(0, 1.2, 0)
+	bot.rotation.y = -PI / 2.0 # face +X
+	player.global_position = Vector3(8, 1.2, 0)
+	await get_tree().physics_frame
+	await get_tree().physics_frame
+	_check(bot._can_see(player, 8.0), "T14 bot sees exposed enemy")
+	var wall := StaticBody3D.new()
+	wall.collision_layer = 1
+	var wall_shape := CollisionShape3D.new()
+	var wall_box := BoxShape3D.new()
+	wall_box.size = Vector3(1, 4, 6)
+	wall_shape.shape = wall_box
+	wall.add_child(wall_shape)
+	wall.position = Vector3(4, 2, 0)
+	add_child(wall)
+	await get_tree().physics_frame
+	await get_tree().physics_frame
+	_check(not bot._can_see(player, 8.0), "T15 wall blocks bot sight")
+	_check(bot._hit_chance(2.0) > bot._hit_chance(14.0), "T16 accuracy falls with distance")
+
+	print("TESTS PASS" if _ok else "TESTS FAIL")
+	get_tree().quit(0 if _ok else 1)
