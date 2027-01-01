@@ -1,1 +1,15 @@
-IyBDaGFuZ2Vsb2cKCiMjIE7Do28gbGFuw6dhZG8KLSBNb3J0ZSwgcGxhY2FyIGUgcmVzcGF3biBsaWdhZG9zIGRlIHBvbnRhIGEgcG9udGEgKGpvZ2Fkb3IgZSBib3RzIHJlbmFzY2VtIGVtIDNzLCBwbGFjYXIgY29udGEgbm9zIGRvaXMgc2VudGlkb3MsIGtpbGwgZmVlZCBlIHRlbGEgZGUgdml0w7NyaWEpLgotIEJvdHM6IG1vdmltZW50byBjb250w61udW8gbmEgdmVsb2NpZGFkZSBjZXJ0YSwgcGF0cnVsaGEgcGVydG8gZG8gcHLDs3ByaW8gc3Bhd24sIGRlc3ZpbyBkZSBjcmF0ZXMvcGFyZWRlcywgc2VwYXJhw6fDo28gZW50cmUgYm90cyBlIHN0cmFmZSBlbSBjb21iYXRlLgotIEJvdHM6IHBlcmNlcMOnw6NvIGNvbSBsaW5oYSBkZSB2aXPDo28sIGNhbXBvIGRlIHZpc8OjbyBlIGFsY2FuY2UgbcOheGltbzsgdGlybyBjb20gY2Fkw6puY2lhLCBwcmVjaXPDo28gcXVlIGNhaSBjb20gYSBkaXN0w6JuY2lhLCB0cmFjZXIgZSBzb20uCi0gUGxheWVyOiBjw7NwaWFzIHJlbW90YXMgbsOjbyBsZWVtIG8gaW5wdXQgbG9jYWwsIGPDom1lcmEgbsOjbyBzYWx0YSBhcMOzcyBvIHNwYXduLCBhZ2FjaGFyIGFiYWl4YSBjw6Fwc3VsYSBlIGPDom1lcmEsIGpveXN0aWNrIGFuYWzDs2dpY28gcHJlc2VydmEgbWFnbml0dWRlLCBwdWxvIHNlbSBidW5ueSBob3Agc2VndXJhbmRvIG8gYm90w6NvLgotIFBhcnRpZGEgc29sbyBhZ29yYSDDqSAzdjMgZGUgdmVyZGFkZSAoam9nYWRvciArIDIgYm90cyBjb250cmEgMyBib3RzKSwgY2FkYSB1bSBubyBzZXUgbWFyY2Fkb3IgZGUgc3Bhd24uCi0gUkVBRE1FIGNvbSBwcmludHMgZG8gam9nbywgZG93bmxvYWQgZGlyZXRvIGUgcGFzc28gYSBwYXNzbyBkZSBpbnN0YWxhw6fDo287IGBwcm9qZWN0LmdvZG90YCBzZW0gc2XDp8OjbyBkdXBsaWNhZGEuCgojIyAxLjAuMSDigJQgMjAyNi0xMi0zMAotIE1lbnUgaW5pY2lhbCBjb20gSm9nYXIgU29sbyAvIEhvc3QgLyBKb2luIGUgYm90w6NvIEFUVUFMSVpBUi4KCiMjIDEuMC4wIOKAlCAyMDI2LTEyLTMwCi0gQ2ljbG9zIEdhdW50bGV0IDHigJMxMCDigJQgcHJvamV0byBjb21wbGV0bywgQVBLIEFuZHJvaWQgZXhwb3J0YWRvICgyOSBNQikuCg==
+# Changelog
+
+## Não lançado
+- Morte, placar e respawn ligados de ponta a ponta (jogador e bots renascem em 3s, placar conta nos dois sentidos, kill feed e tela de vitória).
+- Bots: movimento contínuo na velocidade certa, patrulha perto do próprio spawn, desvio de crates/paredes, separação entre bots e strafe em combate.
+- Bots: percepção com linha de visão, campo de visão e alcance máximo; tiro com cadência, precisão que cai com a distância, tracer e som.
+- Player: cópias remotas não leem o input local, câmera não salta após o spawn, agachar abaixa cápsula e câmera, joystick analógico preserva magnitude, pulo sem bunny hop segurando o botão.
+- Partida solo agora é 3v3 de verdade (jogador + 2 bots contra 3 bots), cada um no seu marcador de spawn.
+- README com prints do jogo, download direto e passo a passo de instalação; `project.godot` sem seção duplicada.
+
+## 1.0.1 — 2026-12-30
+- Menu inicial com Jogar Solo / Host / Join e botão ATUALIZAR.
+
+## 1.0.0 — 2026-12-30
+- Ciclos Gauntlet 1–10 — projeto completo, APK Android exportado (29 MB).
