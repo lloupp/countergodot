@@ -1,1 +1,78 @@
-IyBNYWluIOKAlCBsb2FkcyBMZXZlbCwgc3Bhd25zIGxvY2FsIFBsYXllciArIGJvdHMgZnJvbSBHYW1lTWFuYWdlciByb3N0ZXIgKG9mZmxpbmUgZmFsbGJhY2spLgpleHRlbmRzIE5vZGUzRAoKZnVuYyBfcmVhZHkoKSAtPiB2b2lkOgoJdmFyIGxldmVsIDo9IHByZWxvYWQoInJlczovL3NjZW5lcy9MZXZlbC50c2NuIikuaW5zdGFudGlhdGUoKQoJYWRkX2NoaWxkKGxldmVsKQoJdmFyIGh1ZCA9IHByZWxvYWQoInJlczovL3NjZW5lcy9VSS9IVUQudHNjbiIpLmluc3RhbnRpYXRlKCkKCWFkZF9jaGlsZChodWQpCgl2YXIgZ20gOj0gZ2V0X25vZGVfb3JfbnVsbCgiL3Jvb3QvR2FtZU1hbmFnZXIiKQoJIyBSZXNwYXduIG1hcmtlcnMgbXVzdCBiZSByZWdpc3RlcmVkIG9yIG5vYm9keSBjb21lcyBiYWNrIGFmdGVyIGR5aW5nLgoJZm9yIHRlYW1faWQgaW4gWzAsIDFdOgoJCXZhciBtYXJrZXJzX25vZGUgOj0gbGV2ZWwuZ2V0X25vZGVfb3JfbnVsbCgiU3Bhd25zXyVkIiAlIHRlYW1faWQpCgkJaWYgZ20gYW5kIG1hcmtlcnNfbm9kZToKCQkJZ20ucmVnaXN0ZXJfc3Bhd25zKHRlYW1faWQsIG1hcmtlcnNfbm9kZS5nZXRfY2hpbGRyZW4oKSkKCWlmIGdtOgoJCWdtLnBsYXllcl9kaWVkLmNvbm5lY3QoX29uX3BsYXllcl9kaWVkLmJpbmQoaHVkKSkKCQlnbS5tYXRjaF9vdmVyLmNvbm5lY3QoX29uX21hdGNoX292ZXIpCgkjIE9mZmxpbmUgZGVmYXVsdDogaG9zdCBpcyBCTFVFOyByZWdpc3RlciBzbyByZXNwYXducy9zY29yZSB3b3JrIHdpdGhvdXQgYSBwZWVyLgoJdmFyIG5ldCA6PSBnZXRfbm9kZV9vcl9udWxsKCIvcm9vdC9OZXR3b3JrTWFuYWdlciIpCglpZiBuZXQgYW5kIG5vdCBuZXQuaXNfc2VydmVyKCk6CgkJZ2V0X25vZGVfb3JfbnVsbCgiL3Jvb3QvVGVhbU1hbmFnZXIiKS5yZWdpc3Rlcl9zZWxmKCJIb3N0IiwgMCkKCWlmIGdtIGFuZCBnbS5nZXRfcm9zdGVyKCkuaXNfZW1wdHkoKToKCQkjIFNvbG8gM3YzOiB0aGUgcGxheWVyIHBsdXMgdHdvIGJsdWUgYm90cyBhZ2FpbnN0IHRocmVlIHJlZCBib3RzLgoJCWdtLnNldF9yb3N0ZXIoWwoJCQl7ImlkIjogMSwgInRlYW0iOiAwLCAia2luZCI6ICJodW1hbiIsICJuYW1lIjogIlBsYXllcl8xIn0sCgkJCXsiaWQiOiAyLCAidGVhbSI6IDAsICJraW5kIjogImJvdCIsICJuYW1lIjogIkJvdF9CbHVlXzEifSwKCQkJeyJpZCI6IDMsICJ0ZWFtIjogMCwgImtpbmQiOiAiYm90IiwgIm5hbWUiOiAiQm90X0JsdWVfMiJ9LAoJCQl7ImlkIjogNCwgInRlYW0iOiAxLCAia2luZCI6ICJib3QiLCAibmFtZSI6ICJCb3RfUmVkXzEifSwKCQkJeyJpZCI6IDUsICJ0ZWFtIjogMSwgImtpbmQiOiAiYm90IiwgIm5hbWUiOiAiQm90X1JlZF8yIn0sCgkJCXsiaWQiOiA2LCAidGVhbSI6IDEsICJraW5kIjogImJvdCIsICJuYW1lIjogIkJvdF9SZWRfMyJ9LAoJCV0pCgl2YXIgc3Bhd25faW5kZXggOj0gezA6IDAsIDE6IDB9Cgl2YXIgbG9jYWxfaHVtYW5fYXNzaWduZWQgOj0gZmFsc2UKCWZvciBlbnRyeSBpbiBnbS5nZXRfcm9zdGVyKCk6CgkJdmFyIGtpbmQgOj0gc3RyKGVudHJ5LmdldCgia2luZCIsICJib3QiKSkKCQl2YXIgdGVhbV9pZCA6PSBpbnQoZW50cnlbInRlYW0iXSkKCQl2YXIgc3Bhd25fcG9zaXRpb24gOj0gX3NwYXduX2Zvcih0ZWFtX2lkLCBsZXZlbCwgaW50KHNwYXduX2luZGV4W3RlYW1faWRdKSkKCQlzcGF3bl9pbmRleFt0ZWFtX2lkXSA9IGludChzcGF3bl9pbmRleFt0ZWFtX2lkXSkgKyAxCgkJaWYga2luZCA9PSAiaHVtYW4iOgoJCQl2YXIgcCA9IHByZWxvYWQoInJlczovL3NjZW5lcy9QbGF5ZXIudHNjbiIpLmluc3RhbnRpYXRlKCkKCQkJYWRkX2NoaWxkKHApCgkJCXAuZ2xvYmFsX3Bvc2l0aW9uID0gc3Bhd25fcG9zaXRpb24KCQkJIyBPbmx5IHRoZSBmaXJzdCBodW1hbiBvbiB0aGlzIG1hY2hpbmUgcmVhZHMgbG9jYWwgaW5wdXQ7IHJlbW90ZQoJCQkjIGNvcGllcyBhcmUgZHJpdmVuIGJ5IHRoZWlyIG93bmVyIHBlZXIuCgkJCXZhciBpc19sb2NhbCA6PSBub3QgbG9jYWxfaHVtYW5fYXNzaWduZWQKCQkJbG9jYWxfaHVtYW5fYXNzaWduZWQgPSB0cnVlCgkJCXAuc2V0dXAoaW50KGVudHJ5WyJpZCJdKSwgdGVhbV9pZCwgaXNfbG9jYWwpCgkJCXAuZmFjZV95YXcoLVBJIC8gMi4wIGlmIHRlYW1faWQgPT0gMCBlbHNlIFBJIC8gMi4wKQoJCWVsaWYga2luZCA9PSAiYm90IjoKCQkJdmFyIGIgPSBwcmVsb2FkKCJyZXM6Ly9zY2VuZXMvQm90LnRzY24iKS5pbnN0YW50aWF0ZSgpCgkJCWFkZF9jaGlsZChiKQoJCQliLmdsb2JhbF9wb3NpdGlvbiA9IHNwYXduX3Bvc2l0aW9uCgkJCWIucm90YXRpb24ueSA9IC1QSSAvIDIuMCBpZiB0ZWFtX2lkID09IDAgZWxzZSBQSSAvIDIuMAoJCQliLnNldHVwKHRlYW1faWQsIGludChlbnRyeVsiaWQiXSkpCgpmdW5jIF9zcGF3bl9mb3IodGVhbV9pZDogaW50LCBsZXZlbDogTm9kZSwgaW5kZXg6IGludCA9IDApIC0+IFZlY3RvcjM6Cgl2YXIgbWFya2VycyA6PSBsZXZlbC5nZXRfbm9kZV9vcl9udWxsKCJTcGF3bnNfJWQiICUgdGVhbV9pZCkKCWlmIG1hcmtlcnMgYW5kIG1hcmtlcnMuZ2V0X2NoaWxkX2NvdW50KCkgPiAwOgoJCXJldHVybiAobWFya2Vycy5nZXRfY2hpbGQoaW5kZXggJSBtYXJrZXJzLmdldF9jaGlsZF9jb3VudCgpKSBhcyBOb2RlM0QpLmdsb2JhbF9wb3NpdGlvbgoJcmV0dXJuIFZlY3RvcjMoLTE0IGlmIHRlYW1faWQgPT0gMCBlbHNlIDE0LCAxLjIsIDApCgpmdW5jIF9vbl9wbGF5ZXJfZGllZChhdHRhY2tlcl90ZWFtX2lkOiBpbnQsIHZpY3RpbV90ZWFtX2lkOiBpbnQsIF92aWN0aW06IE5vZGUsIGh1ZDogTm9kZSkgLT4gdm9pZDoKCWlmIGh1ZCBhbmQgaHVkLmhhc19tZXRob2QoImFkZF9raWxsIik6CgkJaHVkLmFkZF9raWxsKCIlcyBlbGltaW5vdSAlcyIgJSBbCgkJCSJCTFVFIiBpZiBhdHRhY2tlcl90ZWFtX2lkID09IDAgZWxzZSAiUkVEIiwKCQkJIkJMVUUiIGlmIHZpY3RpbV90ZWFtX2lkID09IDAgZWxzZSAiUkVEIiwKCQldKQoKZnVuYyBfb25fbWF0Y2hfb3Zlcih3aW5uZXJfdGVhbV9pZDogaW50KSAtPiB2b2lkOgoJdmFyIGVuZF9zY3JlZW4gPSBwcmVsb2FkKCJyZXM6Ly9zY2VuZXMvVUkvRW5kU2NyZWVuLnRzY24iKS5pbnN0YW50aWF0ZSgpCglhZGRfY2hpbGQoZW5kX3NjcmVlbikKCXZhciBsYWJlbCA6PSBlbmRfc2NyZWVuLmdldF9ub2RlX29yX251bGwoIldpbm5lckxhYmVsIikKCWlmIGxhYmVsOgoJCWxhYmVsLnRleHQgPSAiJXMgV0lOUyEiICUgKCJCTFVFIiBpZiB3aW5uZXJfdGVhbV9pZCA9PSAwIGVsc2UgIlJFRCIpCgl2YXIgYmFjayA6PSBlbmRfc2NyZWVuLmdldF9ub2RlX29yX251bGwoIkJhY2tCdXR0b24iKQoJaWYgYmFjazoKCQliYWNrLnByZXNzZWQuY29ubmVjdChmdW5jKCkgLT4gdm9pZDoKCQkJZ2V0X3RyZWUoKS5jaGFuZ2Vfc2NlbmVfdG9fZmlsZSgicmVzOi8vc2NlbmVzL1VJL01haW5NZW51LnRzY24iKSkK
+# Main — loads Level, spawns local Player + bots from GameManager roster (offline fallback).
+extends Node3D
+
+func _ready() -> void:
+	var level := preload("res://scenes/Level.tscn").instantiate()
+	add_child(level)
+	var hud = preload("res://scenes/UI/HUD.tscn").instantiate()
+	add_child(hud)
+	var gm := get_node_or_null("/root/GameManager")
+	# Respawn markers must be registered or nobody comes back after dying.
+	for team_id in [0, 1]:
+		var markers_node := level.get_node_or_null("Spawns_%d" % team_id)
+		if gm and markers_node:
+			gm.register_spawns(team_id, markers_node.get_children())
+	if gm:
+		gm.player_died.connect(_on_player_died.bind(hud))
+		gm.match_over.connect(_on_match_over)
+	# Offline default: host is BLUE; register so respawns/score work without a peer.
+	var net := get_node_or_null("/root/NetworkManager")
+	if net and not net.is_server():
+		get_node_or_null("/root/TeamManager").register_self("Host", 0)
+	if gm and gm.get_roster().is_empty():
+		# Solo 3v3: the player plus two blue bots against three red bots.
+		gm.set_roster([
+			{"id": 1, "team": 0, "kind": "human", "name": "Player_1"},
+			{"id": 2, "team": 0, "kind": "bot", "name": "Bot_Blue_1"},
+			{"id": 3, "team": 0, "kind": "bot", "name": "Bot_Blue_2"},
+			{"id": 4, "team": 1, "kind": "bot", "name": "Bot_Red_1"},
+			{"id": 5, "team": 1, "kind": "bot", "name": "Bot_Red_2"},
+			{"id": 6, "team": 1, "kind": "bot", "name": "Bot_Red_3"},
+		])
+	var spawn_index := {0: 0, 1: 0}
+	var local_human_assigned := false
+	for entry in gm.get_roster():
+		var kind := str(entry.get("kind", "bot"))
+		var team_id := int(entry["team"])
+		var spawn_position := _spawn_for(team_id, level, int(spawn_index[team_id]))
+		spawn_index[team_id] = int(spawn_index[team_id]) + 1
+		if kind == "human":
+			var p = preload("res://scenes/Player.tscn").instantiate()
+			add_child(p)
+			p.global_position = spawn_position
+			# Only the first human on this machine reads local input; remote
+			# copies are driven by their owner peer.
+			var is_local := not local_human_assigned
+			local_human_assigned = true
+			p.setup(int(entry["id"]), team_id, is_local)
+			p.face_yaw(-PI / 2.0 if team_id == 0 else PI / 2.0)
+		elif kind == "bot":
+			var b = preload("res://scenes/Bot.tscn").instantiate()
+			add_child(b)
+			b.global_position = spawn_position
+			b.rotation.y = -PI / 2.0 if team_id == 0 else PI / 2.0
+			b.setup(team_id, int(entry["id"]))
+
+func _spawn_for(team_id: int, level: Node, index: int = 0) -> Vector3:
+	var markers := level.get_node_or_null("Spawns_%d" % team_id)
+	if markers and markers.get_child_count() > 0:
+		return (markers.get_child(index % markers.get_child_count()) as Node3D).global_position
+	return Vector3(-14 if team_id == 0 else 14, 1.2, 0)
+
+func _on_player_died(attacker_team_id: int, victim_team_id: int, _victim: Node, hud: Node) -> void:
+	if hud and hud.has_method("add_kill"):
+		hud.add_kill("%s eliminou %s" % [
+			"BLUE" if attacker_team_id == 0 else "RED",
+			"BLUE" if victim_team_id == 0 else "RED",
+		])
+
+func _on_match_over(winner_team_id: int) -> void:
+	var end_screen = preload("res://scenes/UI/EndScreen.tscn").instantiate()
+	add_child(end_screen)
+	var label := end_screen.get_node_or_null("WinnerLabel")
+	if label:
+		label.text = "%s WINS!" % ("BLUE" if winner_team_id == 0 else "RED")
+	var back := end_screen.get_node_or_null("BackButton")
+	if back:
+		back.pressed.connect(func() -> void:
+			get_tree().change_scene_to_file("res://scenes/UI/MainMenu.tscn"))
