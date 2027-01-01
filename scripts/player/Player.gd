@@ -1,1 +1,181 @@
-QGljb24oInJlczovL2Fzc2V0cy9pY29uLnN2ZyIpCiMjIFBsYXllciAoQ2hhcmFjdGVyQm9keTNEKSDigJQgZmlyc3QtcGVyc29uIFRETSBhY3Rvci4KIyBJbnB1dCBpcyBhYnN0cmFjdGVkIHRocm91Z2ggSW5wdXRNYW5hZ2VyIChkZXNrdG9wIGtleXMgLyB0b3VjaCk7IHBoeXNpY3MsIGhlYWx0aCwKIyBkZWF0aC9yZXNwYXduIGFuZCBzaG9vdGluZyBsaXZlIGhlcmUuIE9ubHkgdGhlIGxvY2FsIGNvcHkgcmVhZHMgaW5wdXQ6IHJlbW90ZQojIGNvcGllcyBhcmUgZHJpdmVuIGJ5IHRoZWlyIG93bmVyIHBlZXIsIG5ldmVyIGJ5IHRoZSBsb2NhbCBrZXlib2FyZC9qb3lzdGljay4KY2xhc3NfbmFtZSBQbGF5ZXJBY3RvcgpleHRlbmRzIENoYXJhY3RlckJvZHkzRAoKc2lnbmFsIGRpZWQKc2lnbmFsIGhlYWx0aF9jaGFuZ2VkKG5ld19ocDogaW50LCBtYXhfaHA6IGludCkKc2lnbmFsIHdlYXBvbl9jaGFuZ2VkKGN1cnJlbnRfbm9kZTogTm9kZTNEKQoKY29uc3QgVEVBTV9CTFVFIDo9IDAKY29uc3QgVEVBTV9SRUQgOj0gMQpAZXhwb3J0IHZhciBtb3ZlbWVudF9zcGVlZCA6PSA1LjAKQGV4cG9ydCB2YXIgc3ByaW50X3NwZWVkIDo9IDguMApAZXhwb3J0IHZhciBjcm91Y2hfc3BlZWQgOj0gMi42CkBleHBvcnQgdmFyIGp1bXBfdmVsb2NpdHkgOj0gNC4zCkBleHBvcnQgdmFyIHN0YW5kX2hlYWRfaGVpZ2h0IDo9IDEuNgpAZXhwb3J0IHZhciBjcm91Y2hfaGVhZF9oZWlnaHQgOj0gMS4wCnZhciBtb3VzZV9zZW5zaXRpdml0eSA6PSAwLjAxCnZhciBoZWFsdGg6IGludCA9IDEwMAp2YXIgbWF4X2hlYWx0aDogaW50ID0gMTAwCnZhciBkZWFkIDo9IGZhbHNlCnZhciBfYWN0b3JfaWQ6IGludCA9IC0xCnZhciBfdGVhbV9pZDogaW50ID0gMQp2YXIgbG9jYWxfcGxheWVyIDo9IGZhbHNlCnZhciBfaGVhZDogTm9kZTNECnZhciBfY2FtZXJhOiBDYW1lcmEzRAp2YXIgX3dlYXBvbnM6IE5vZGUKdmFyIF9zaGFwZTogQ29sbGlzaW9uU2hhcGUzRAp2YXIgX2NhcHN1bGU6IENhcHN1bGVTaGFwZTNECnZhciBfc3RhbmRfY2Fwc3VsZV9oZWlnaHQgOj0gMS44CnZhciBfc2F2ZWRfY29sbGlzaW9uX2xheWVyIDo9IDIKdmFyIF95YXcgOj0gMC4wCnZhciBfcGl0Y2ggOj0gMC4wCnZhciBfbGFzdF9hdHRhY2tlciA6PSAxCgpmdW5jIGdldF90ZWFtKCkgLT4gaW50OiByZXR1cm4gX3RlYW1faWQKZnVuYyBpc19sb2NhbCgpIC0+IGJvb2w6IHJldHVybiBsb2NhbF9wbGF5ZXIKCiMjIENhbGxlZCBieSBNYWluIGFmdGVyIHBvc2l0aW9uaW5nLiBgaXNfbG9jYWxfcGxheWVyYCBtdXN0IGJlIGZhbHNlIGZvciByZW1vdGUKIyMgcGVlcnMgc28gdGhlaXIgY29weSBuZXZlciBjb25zdW1lcyBsb2NhbCBpbnB1dC4KZnVuYyBzZXR1cChhY3Rvcl9pZDogaW50LCB0ZWFtX2lkOiBpbnQsIGlzX2xvY2FsX3BsYXllcjogYm9vbCA9IHRydWUpIC0+IHZvaWQ6CglfYWN0b3JfaWQgPSBhY3Rvcl9pZAoJX3RlYW1faWQgPSB0ZWFtX2lkCglsb2NhbF9wbGF5ZXIgPSBpc19sb2NhbF9wbGF5ZXIKCWFkZF90b19ncm91cCgiYWN0b3JzIikKCWlmIGxvY2FsX3BsYXllcjoKCQlhZGRfdG9fZ3JvdXAoImxvY2FsX3BsYXllciIpCgllbGlmIGlzX2luX2dyb3VwKCJsb2NhbF9wbGF5ZXIiKToKCQlyZW1vdmVfZnJvbV9ncm91cCgibG9jYWxfcGxheWVyIikKCV95YXcgPSByb3RhdGlvbi55CglpZiBfY2FtZXJhOgoJCV9jYW1lcmEuY3VycmVudCA9IGxvY2FsX3BsYXllcgoKIyMgRmFjZSBhIHdvcmxkIHlhdyAoc3Bhd24gb3JpZW50YXRpb24pIHdpdGhvdXQgdGhlIGNhbWVyYSBzbmFwcGluZyBiYWNrIG9uIHRoZQojIyBmaXJzdCBtb3VzZS90b3VjaCBsb29rLgpmdW5jIGZhY2VfeWF3KHlhdzogZmxvYXQpIC0+IHZvaWQ6CglfeWF3ID0geWF3Cglyb3RhdGlvbi55ID0geWF3CgpmdW5jIF9yZWFkeSgpIC0+IHZvaWQ6CglfaGVhZCA9ICRIZWFkCglfY2FtZXJhID0gJEhlYWQvQ2FtZXJhM0QKCV93ZWFwb25zID0gJFdlYXBvbnNNYW5hZ2VyCglfc2hhcGUgPSAkQ29sbGlzaW9uU2hhcGUzRAoJX3NhdmVkX2NvbGxpc2lvbl9sYXllciA9IGNvbGxpc2lvbl9sYXllcgoJaWYgX3NoYXBlIGFuZCBfc2hhcGUuc2hhcGUgaXMgQ2Fwc3VsZVNoYXBlM0Q6CgkJIyBEdXBsaWNhdGUgc28gY3JvdWNoaW5nIGRvZXMgbm90IHNocmluayBldmVyeSBpbnN0YW5jZSBzaGFyaW5nIHRoZSByZXNvdXJjZS4KCQlfY2Fwc3VsZSA9IChfc2hhcGUuc2hhcGUgYXMgQ2Fwc3VsZVNoYXBlM0QpLmR1cGxpY2F0ZSgpCgkJX3NoYXBlLnNoYXBlID0gX2NhcHN1bGUKCQlfc3RhbmRfY2Fwc3VsZV9oZWlnaHQgPSBfY2Fwc3VsZS5oZWlnaHQKCV93ZWFwb25zLnNldF9vd25lcl9yZWYoc2VsZikKCV95YXcgPSByb3RhdGlvbi55CglfY2FtZXJhLmN1cnJlbnQgPSBsb2NhbF9wbGF5ZXIKCmZ1bmMgX3VuaGFuZGxlZF9pbnB1dChldmVudDogSW5wdXRFdmVudCkgLT4gdm9pZDoKCWlmIG5vdCBsb2NhbF9wbGF5ZXIgb3IgZGVhZDoKCQlyZXR1cm4KCWlmIGV2ZW50IGlzIElucHV0RXZlbnRNb3VzZU1vdGlvbiBhbmQgSW5wdXQubW91c2VfbW9kZSA9PSBJbnB1dC5NT1VTRV9NT0RFX0NBUFRVUkVEOgoJCV9sb29rKGV2ZW50LnJlbGF0aXZlICogbW91c2Vfc2Vuc2l0aXZpdHkpCgpmdW5jIF9sb29rKGRlbHRhX3ZlYzogVmVjdG9yMikgLT4gdm9pZDoKCV95YXcgLT0gZGVsdGFfdmVjLngKCV9waXRjaCA9IGNsYW1wZihfcGl0Y2ggLSBkZWx0YV92ZWMueSwgLTEuNDUsIDEuNDUpCglyb3RhdGlvbi55ID0gX3lhdwoJaWYgX2hlYWQ6CgkJX2hlYWQucm90YXRpb24ueCA9IF9waXRjaAoKZnVuYyB0YWtlX2RhbWFnZShhbW91bnQ6IGludCwgYXR0YWNrZXJfdGVhbTogaW50ID0gLTEpIC0+IHZvaWQ6CglpZiBkZWFkIG9yIGhlYWx0aCA8PSAwOgoJCXJldHVybgoJaWYgYXR0YWNrZXJfdGVhbSA9PSBfdGVhbV9pZDoKCQlyZXR1cm4gIyBObyBmcmllbmRseSBmaXJlLgoJX2xhc3RfYXR0YWNrZXIgPSBhdHRhY2tlcl90ZWFtIGlmIGF0dGFja2VyX3RlYW0gPj0gMCBlbHNlIDEgLSBfdGVhbV9pZAoJaGVhbHRoID0gbWF4KDAsIGhlYWx0aCAtIGFtb3VudCkKCWhlYWx0aF9jaGFuZ2VkLmVtaXQoaGVhbHRoLCBtYXhfaGVhbHRoKQoJaWYgaGVhbHRoIDw9IDA6CgkJZGllKCkKCmZ1bmMgZGllKCkgLT4gdm9pZDoKCWlmIGRlYWQ6CgkJcmV0dXJuCglkZWFkID0gdHJ1ZQoJdmlzaWJsZSA9IGZhbHNlCglzZXRfY29sbGlzaW9uX2xheWVyKDApCgl2ZWxvY2l0eSA9IFZlY3RvcjMuWkVSTwoJZGllZC5lbWl0KCkKCXZhciBnbSA6PSBnZXRfbm9kZV9vcl9udWxsKCIvcm9vdC9HYW1lTWFuYWdlciIpCglpZiBnbSBhbmQgZ20uaGFzX21ldGhvZCgib25fYWN0b3JfZGllZCIpOgoJCWdtLm9uX2FjdG9yX2RpZWQoX2FjdG9yX2lkLCBfbGFzdF9hdHRhY2tlciwgc2VsZikKCiMjIFJlc3RvcmUgdGhlIGFjdG9yIGF0IGEgc3Bhd24gcG9pbnQgKGNhbGxlZCBieSBHYW1lTWFuYWdlciBhZnRlciByZXNwYXduX3RpbWUpLgpmdW5jIHJlc3Bhd24oc3Bhd25fcG9zaXRpb246IFZlY3RvcjMpIC0+IHZvaWQ6CglnbG9iYWxfcG9zaXRpb24gPSBzcGF3bl9wb3NpdGlvbgoJdmVsb2NpdHkgPSBWZWN0b3IzLlpFUk8KCWhlYWx0aCA9IG1heF9oZWFsdGgKCWRlYWQgPSBmYWxzZQoJdmlzaWJsZSA9IHRydWUKCXNldF9jb2xsaXNpb25fbGF5ZXIoX3NhdmVkX2NvbGxpc2lvbl9sYXllcikKCWZhY2VfeWF3KC1QSSAvIDIuMCBpZiBzcGF3bl9wb3NpdGlvbi54IDwgMC4wIGVsc2UgUEkgLyAyLjApCglfcGl0Y2ggPSAwLjAKCWlmIF9oZWFkOgoJCV9oZWFkLnJvdGF0aW9uLnggPSAwLjAKCWhlYWx0aF9jaGFuZ2VkLmVtaXQoaGVhbHRoLCBtYXhfaGVhbHRoKQoKZnVuYyBfcGh5c2ljc19wcm9jZXNzKGRlbHRhOiBmbG9hdCkgLT4gdm9pZDoKCWlmIGRlYWQgb3Igbm90IGxvY2FsX3BsYXllcjoKCQlyZXR1cm4KCSMgQW5hbG9nIG1hZ25pdHVkZSBpcyBwcmVzZXJ2ZWQ6IGEgbGlnaHQgam95c3RpY2sgdGlsdCB3YWxrcyBzbG93bHkuCgl2YXIgaW5wdXRfdmVjIDo9IFZlY3RvcjIuWkVSTwoJaWYgSW5wdXRNYW5hZ2VyOgoJCWlucHV0X3ZlYyA9IElucHV0TWFuYWdlci5tb3ZlX2lucHV0KCkKCXZhciBkaXIzIDo9IFZlY3RvcjMoaW5wdXRfdmVjLngsIDAsIC1pbnB1dF92ZWMueSkgIyBqb3lzdGljayB5IHVwID0gZm9yd2FyZAoJaWYgSW5wdXQuaXNfYWN0aW9uX3ByZXNzZWQoIm1vdmVfZm9yd2FyZCIpOiBkaXIzLnogLT0gMS4wCglpZiBJbnB1dC5pc19hY3Rpb25fcHJlc3NlZCgibW92ZV9iYWNrIik6IGRpcjMueiArPSAxLjAKCWlmIElucHV0LmlzX2FjdGlvbl9wcmVzc2VkKCJtb3ZlX2xlZnQiKTogZGlyMy54IC09IDEuMAoJaWYgSW5wdXQuaXNfYWN0aW9uX3ByZXNzZWQoIm1vdmVfcmlnaHQiKTogZGlyMy54ICs9IDEuMAoJaWYgZGlyMy5sZW5ndGgoKSA+IDEuMDoKCQlkaXIzID0gZGlyMy5ub3JtYWxpemVkKCkKCXZhciBmbGF0IDo9IGdsb2JhbF90cmFuc2Zvcm0uYmFzaXMgKiBkaXIzCglmbGF0LnkgPSAwLjAKCXZhciBjcm91Y2hpbmcgOj0gSW5wdXQuaXNfYWN0aW9uX3ByZXNzZWQoImNyb3VjaCIpIG9yIChJbnB1dE1hbmFnZXIgYW5kIElucHV0TWFuYWdlci5jcm91Y2hfaGVsZCgpKQoJdmFyIHNwZWVkIDo9IG1vdmVtZW50X3NwZWVkCglpZiBjcm91Y2hpbmc6CgkJc3BlZWQgPSBjcm91Y2hfc3BlZWQKCWVsaWYgSW5wdXQuaXNfYWN0aW9uX3ByZXNzZWQoInNwcmludCIpOgoJCXNwZWVkID0gc3ByaW50X3NwZWVkCgl2ZWxvY2l0eS54ID0gZmxhdC54ICogc3BlZWQKCXZlbG9jaXR5LnogPSBmbGF0LnogKiBzcGVlZAoJX3VwZGF0ZV9jcm91Y2goY3JvdWNoaW5nLCBkZWx0YSkKCXZhciBncmF2aXR5IDo9IGZsb2F0KFByb2plY3RTZXR0aW5ncy5nZXRfc2V0dGluZygicGh5c2ljcy8zZC9kZWZhdWx0X2dyYXZpdHkiLCA5LjgpKQoJaWYgaXNfb25fZmxvb3IoKToKCQlpZiB2ZWxvY2l0eS55IDwgMC4wOgoJCQl2ZWxvY2l0eS55ID0gMC4wCgkJIyBKdW1wIG9ubHkgb24gYSBmcmVzaCBwcmVzcy90YXA6IGhvbGRpbmcgdGhlIGJ1dHRvbiBkb2VzIG5vdCBidW5ueS1ob3AuCgkJaWYgSW5wdXQuaXNfYWN0aW9uX2p1c3RfcHJlc3NlZCgianVtcCIpIG9yIChJbnB1dE1hbmFnZXIgYW5kIElucHV0TWFuYWdlci5qdW1wX3F1ZXVlZCgpKToKCQkJdmVsb2NpdHkueSA9IGp1bXBfdmVsb2NpdHkKCWVsc2U6CgkJdmVsb2NpdHkueSAtPSBncmF2aXR5ICogZGVsdGEKCW1vdmVfYW5kX3NsaWRlKCkKCWlmIElucHV0TWFuYWdlcjoKCQl2YXIgbGQ6IFZlY3RvcjIgPSBJbnB1dE1hbmFnZXIuY29uc3VtZV9sb29rKCkKCQlpZiBsZCAhPSBWZWN0b3IyLlpFUk86CgkJCV9sb29rKGxkKQoJaWYgSW5wdXQuaXNfYWN0aW9uX3ByZXNzZWQoImZpcmUiKSBvciAoSW5wdXRNYW5hZ2VyIGFuZCBJbnB1dE1hbmFnZXIuZmlyZV9oZWxkKCkpOgoJCV93ZWFwb25zLnRyeV9maXJlKHNlbGYpCgllbGlmIElucHV0LmlzX2FjdGlvbl9qdXN0X3ByZXNzZWQoInJlbG9hZCIpIG9yIChJbnB1dE1hbmFnZXIgYW5kIElucHV0TWFuYWdlci5yZWxvYWRfcXVldWVkKCkpOgoJCV93ZWFwb25zLnJlbG9hZCgpCgllbGlmIElucHV0LmlzX2FjdGlvbl9qdXN0X3ByZXNzZWQoInN3aXRjaF93ZWFwb24iKSBvciAoSW5wdXRNYW5hZ2VyIGFuZCBJbnB1dE1hbmFnZXIuc3dpdGNoX3F1ZXVlZCgpKToKCQlfd2VhcG9ucy5uZXh0X3dlYXBvbigpCgpmdW5jIF91cGRhdGVfY3JvdWNoKGNyb3VjaGluZzogYm9vbCwgZGVsdGE6IGZsb2F0KSAtPiB2b2lkOgoJdmFyIHRhcmdldF9oZWFkIDo9IGNyb3VjaF9oZWFkX2hlaWdodCBpZiBjcm91Y2hpbmcgZWxzZSBzdGFuZF9oZWFkX2hlaWdodAoJaWYgX2hlYWQ6CgkJX2hlYWQucG9zaXRpb24ueSA9IGxlcnBmKF9oZWFkLnBvc2l0aW9uLnksIHRhcmdldF9oZWFkLCBjbGFtcGYoZGVsdGEgKiAxMC4wLCAwLjAsIDEuMCkpCglpZiBfY2Fwc3VsZSBhbmQgX3NoYXBlOgoJCXZhciB0YXJnZXRfaGVpZ2h0IDo9IF9zdGFuZF9jYXBzdWxlX2hlaWdodCAqIDAuNjIgaWYgY3JvdWNoaW5nIGVsc2UgX3N0YW5kX2NhcHN1bGVfaGVpZ2h0CgkJX2NhcHN1bGUuaGVpZ2h0ID0gbGVycGYoX2NhcHN1bGUuaGVpZ2h0LCB0YXJnZXRfaGVpZ2h0LCBjbGFtcGYoZGVsdGEgKiAxMC4wLCAwLjAsIDEuMCkpCgkJX3NoYXBlLnBvc2l0aW9uLnkgPSBfY2Fwc3VsZS5oZWlnaHQgKiAwLjUK
+@icon("res://assets/icon.svg")
+## Player (CharacterBody3D) — first-person TDM actor.
+# Input is abstracted through InputManager (desktop keys / touch); physics, health,
+# death/respawn and shooting live here. Only the local copy reads input: remote
+# copies are driven by their owner peer, never by the local keyboard/joystick.
+class_name PlayerActor
+extends CharacterBody3D
+
+signal died
+signal health_changed(new_hp: int, max_hp: int)
+signal weapon_changed(current_node: Node3D)
+
+const TEAM_BLUE := 0
+const TEAM_RED := 1
+@export var movement_speed := 5.0
+@export var sprint_speed := 8.0
+@export var crouch_speed := 2.6
+@export var jump_velocity := 4.3
+@export var stand_head_height := 1.6
+@export var crouch_head_height := 1.0
+var mouse_sensitivity := 0.01
+var health: int = 100
+var max_health: int = 100
+var dead := false
+var _actor_id: int = -1
+var _team_id: int = 1
+var local_player := false
+var _head: Node3D
+var _camera: Camera3D
+var _weapons: Node
+var _shape: CollisionShape3D
+var _capsule: CapsuleShape3D
+var _stand_capsule_height := 1.8
+var _saved_collision_layer := 2
+var _yaw := 0.0
+var _pitch := 0.0
+var _last_attacker := 1
+
+func get_team() -> int: return _team_id
+func is_local() -> bool: return local_player
+
+## Called by Main after positioning. `is_local_player` must be false for remote
+## peers so their copy never consumes local input.
+func setup(actor_id: int, team_id: int, is_local_player: bool = true) -> void:
+	_actor_id = actor_id
+	_team_id = team_id
+	local_player = is_local_player
+	add_to_group("actors")
+	if local_player:
+		add_to_group("local_player")
+	elif is_in_group("local_player"):
+		remove_from_group("local_player")
+	_yaw = rotation.y
+	if _camera:
+		_camera.current = local_player
+
+## Face a world yaw (spawn orientation) without the camera snapping back on the
+## first mouse/touch look.
+func face_yaw(yaw: float) -> void:
+	_yaw = yaw
+	rotation.y = yaw
+
+func _ready() -> void:
+	_head = $Head
+	_camera = $Head/Camera3D
+	_weapons = $WeaponsManager
+	_shape = $CollisionShape3D
+	_saved_collision_layer = collision_layer
+	if _shape and _shape.shape is CapsuleShape3D:
+		# Duplicate so crouching does not shrink every instance sharing the resource.
+		_capsule = (_shape.shape as CapsuleShape3D).duplicate()
+		_shape.shape = _capsule
+		_stand_capsule_height = _capsule.height
+	_weapons.set_owner_ref(self)
+	_yaw = rotation.y
+	_camera.current = local_player
+
+func _unhandled_input(event: InputEvent) -> void:
+	if not local_player or dead:
+		return
+	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+		_look(event.relative * mouse_sensitivity)
+
+func _look(delta_vec: Vector2) -> void:
+	_yaw -= delta_vec.x
+	_pitch = clampf(_pitch - delta_vec.y, -1.45, 1.45)
+	rotation.y = _yaw
+	if _head:
+		_head.rotation.x = _pitch
+
+func take_damage(amount: int, attacker_team: int = -1) -> void:
+	if dead or health <= 0:
+		return
+	if attacker_team == _team_id:
+		return # No friendly fire.
+	_last_attacker = attacker_team if attacker_team >= 0 else 1 - _team_id
+	health = max(0, health - amount)
+	health_changed.emit(health, max_health)
+	if health <= 0:
+		die()
+
+func die() -> void:
+	if dead:
+		return
+	dead = true
+	visible = false
+	set_collision_layer(0)
+	velocity = Vector3.ZERO
+	died.emit()
+	var gm := get_node_or_null("/root/GameManager")
+	if gm and gm.has_method("on_actor_died"):
+		gm.on_actor_died(_actor_id, _last_attacker, self)
+
+## Restore the actor at a spawn point (called by GameManager after respawn_time).
+func respawn(spawn_position: Vector3) -> void:
+	global_position = spawn_position
+	velocity = Vector3.ZERO
+	health = max_health
+	dead = false
+	visible = true
+	set_collision_layer(_saved_collision_layer)
+	face_yaw(-PI / 2.0 if spawn_position.x < 0.0 else PI / 2.0)
+	_pitch = 0.0
+	if _head:
+		_head.rotation.x = 0.0
+	health_changed.emit(health, max_health)
+
+func _physics_process(delta: float) -> void:
+	if dead or not local_player:
+		return
+	# Analog magnitude is preserved: a light joystick tilt walks slowly.
+	var input_vec := Vector2.ZERO
+	if InputManager:
+		input_vec = InputManager.move_input()
+	var dir3 := Vector3(input_vec.x, 0, -input_vec.y) # joystick y up = forward
+	if Input.is_action_pressed("move_forward"): dir3.z -= 1.0
+	if Input.is_action_pressed("move_back"): dir3.z += 1.0
+	if Input.is_action_pressed("move_left"): dir3.x -= 1.0
+	if Input.is_action_pressed("move_right"): dir3.x += 1.0
+	if dir3.length() > 1.0:
+		dir3 = dir3.normalized()
+	var flat := global_transform.basis * dir3
+	flat.y = 0.0
+	var crouching := Input.is_action_pressed("crouch") or (InputManager and InputManager.crouch_held())
+	var speed := movement_speed
+	if crouching:
+		speed = crouch_speed
+	elif Input.is_action_pressed("sprint"):
+		speed = sprint_speed
+	velocity.x = flat.x * speed
+	velocity.z = flat.z * speed
+	_update_crouch(crouching, delta)
+	var gravity := float(ProjectSettings.get_setting("physics/3d/default_gravity", 9.8))
+	if is_on_floor():
+		if velocity.y < 0.0:
+			velocity.y = 0.0
+		# Jump only on a fresh press/tap: holding the button does not bunny-hop.
+		if Input.is_action_just_pressed("jump") or (InputManager and InputManager.jump_queued()):
+			velocity.y = jump_velocity
+	else:
+		velocity.y -= gravity * delta
+	move_and_slide()
+	if InputManager:
+		var ld: Vector2 = InputManager.consume_look()
+		if ld != Vector2.ZERO:
+			_look(ld)
+	if Input.is_action_pressed("fire") or (InputManager and InputManager.fire_held()):
+		_weapons.try_fire(self)
+	elif Input.is_action_just_pressed("reload") or (InputManager and InputManager.reload_queued()):
+		_weapons.reload()
+	elif Input.is_action_just_pressed("switch_weapon") or (InputManager and InputManager.switch_queued()):
+		_weapons.next_weapon()
+
+func _update_crouch(crouching: bool, delta: float) -> void:
+	var target_head := crouch_head_height if crouching else stand_head_height
+	if _head:
+		_head.position.y = lerpf(_head.position.y, target_head, clampf(delta * 10.0, 0.0, 1.0))
+	if _capsule and _shape:
+		var target_height := _stand_capsule_height * 0.62 if crouching else _stand_capsule_height
+		_capsule.height = lerpf(_capsule.height, target_height, clampf(delta * 10.0, 0.0, 1.0))
+		_shape.position.y = _capsule.height * 0.5
