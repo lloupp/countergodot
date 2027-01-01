@@ -1,1 +1,48 @@
-IyBDb3VudGVyR29kb3Qg4oCUIFRETSBGUFMgKEdvZG90IDQuNywgR0RTY3JpcHQpCgpUZWFtIERlYXRobWF0Y2ggKiozdjMqKiBpbnNwaXJhZG8gbm8gQ291bnRlci1TdHJpa2UsIGZlaXRvIGVtIEdvZG90IDQuNyBwYXJhCkFuZHJvaWQgKGUgZGVza3RvcCk6IHZvY8OqIGUgZG9pcyBib3RzIGNvbnRyYSB0csOqcyBib3RzLCBvdSBIb3N0L0pvaW4gY29tIHVtCmFtaWdvIG5hIG1lc21hIHJlZGUuIFByaW1laXJvIHRpbWUgYSAqKjUwIGtpbGxzKiogdmVuY2U7IHJlc3Bhd24gZW0gMyBzZWd1bmRvcy4KCiFbTWVudSBkbyBDb3VudGVyR29kb3RdKG1lbnVfcHJpbnQucG5nKQoKIVtHYW1lcGxheSBkbyBDb3VudGVyR29kb3RdKGdhbWVfcHJpbnQucG5nKQoKIyMgQmFpeGFyIGUgam9nYXIgKEFuZHJvaWQpCgoxLiBCYWl4ZSBvIEFQSyBkYSAqKltyZWxlYXNlIG1haXMgcmVjZW50ZV0oaHR0cHM6Ly9naXRodWIuY29tL2xsb3VwcC9jb3VudGVyZ29kb3QvcmVsZWFzZXMvbGF0ZXN0KSoqLgoyLiBBYnJhIG8gYXJxdWl2byBubyBjZWx1bGFyIGUgcGVybWl0YSBpbnN0YWxhciBhcHBzIGRlIGZvcmEgZGEgUGxheSBTdG9yZSwgc2UgbyBBbmRyb2lkIHBlZGlyLgozLiBSZXF1aXNpdG9zOiBBbmRyb2lkIDcuMCsgKG1pbiBTREsgMjQpLCB0ZWxhIGVtIG1vZG8gcGFpc2FnZW0uCjQuIE5vIG1lbnU6ICoqSm9nYXIgU29sbyoqIGNvbnRyYSBib3RzLCAqKkhvc3QgNzc3NyoqIHBhcmEgY3JpYXIgYSBwYXJ0aWRhIG91CiAgICoqSm9pbioqIHBhcmEgZW50cmFyIG5vIElQIGRlIHF1ZW0gY3Jpb3UgKG1lc21hIHJlZGUgV2ktRmkpLgo1LiBPIGJvdMOjbyAqKkFUVUFMSVpBUioqIG5vIG1lbnUgYXZpc2EgcXVhbmRvIHNhaSB1bWEgdmVyc8OjbyBub3ZhLgoKIyMgQ29tbyBqb2dhCgotICoqQXJtYXM6KiogcGlzdG9sYSwgcmlmbGUgZSBmYWNhICh0cm9jYSBwZWxvIGJvdMOjby90ZWNsYSBkZSB0cm9jYSwgcmVjYXJyZWdhIG5vIGJvdMOjbyBkZSByZWNhcmdhKS4KLSAqKkJvdHM6KiogcGF0cnVsaGFtIHBlcnRvIGRvIHNwYXduLCBwZXJzZWd1ZW0gcXVlbSB2ZWVtIChwcmVjaXNhbSBkZSBsaW5oYSBkZQogIHZpc8OjbyDigJQgcGFyZWRlIHByb3RlZ2UpLCBzdHJhZmFtIG5vIGNvbWJhdGUgZSBhdGlyYW0gY29tIHByZWNpc8OjbyBxdWUgY2FpIGNvbSBhIGRpc3TDom5jaWEuCi0gKipDb250cm9sZXMgdG91Y2g6Kiogam95c3RpY2sgdmlydHVhbCBwYXJhIGFuZGFyLCBhcnJhc3RhciBwYXJhIG1pcmFyIGUgYm90w7VlcwogIGRlIGF0aXJhciwgcHVsYXIsIGFnYWNoYXIsIHJlY2FycmVnYXIgZSB0cm9jYXIgZGUgYXJtYS4KLSAqKkRlc2t0b3A6KiogV0FTRCArIG1vdXNlLCBTaGlmdCBjb3JyZSwgQ3RybCBhZ2FjaGEsIEVzcGHDp28gcHVsYSwgUiByZWNhcnJlZ2EuCgojIyBQYXJhIGRlc2Vudm9sdmVyCgpSb2RhciBhIHBhcnRpZGE6IGBnb2RvdCAtLWhlYWRsZXNzIC0tcXVpdC1hZnRlciA1IHJlczovL3NjZW5lcy9NYWluLnRzY25gIMK3ClRlc3RlczogYHJlczovL3NjZW5lcy9UZXN0UnVubmVyLnRzY25gLgoKRXhwb3J0IEFuZHJvaWQgKFNESyArIGV4cG9ydCB0ZW1wbGF0ZXMgNC43LCBrZXlzdG9yZSBlbSBgYW5kcm9pZC9kZWJ1Zy5rZXlzdG9yZWApOgpgZ29kb3QgLS1oZWFkbGVzcyAtLWV4cG9ydC1kZWJ1ZyAiQW5kcm9pZCIgYnVpbGQvZ2FtZS5hcGtgIOKGkiBsYW5kc2NhcGUsCmFybTY0LXY4YSwgbWluIFNESyAyNCAvIHRhcmdldCAzNCwgcGVybWlzc8OjbyBJTlRFUk5FVCAobXVsdGlwbGF5ZXIgRU5ldCwgcG9ydGEgNzc3NykuCgpFc3RydXR1cmE6IGBzY3JpcHRzL2F1dG9sb2FkL2AgKEdhbWVNYW5hZ2VyL05ldHdvcmsvVGVhbS9JbnB1dC9VcGRhdGUpLApgc2NyaXB0cy9wbGF5ZXIvYCwgYHNjcmlwdHMvd2VhcG9ucy9gLCBgc2NyaXB0cy9haS9Cb3QuZ2RgLApgc2NyaXB0cy91aS9gIChIVUQvTWFpbk1lbnUvVG91Y2hDb250cm9scy9WaXJ0dWFsSm95c3RpY2spLCBgc2NlbmVzL2AuCgojIyBBc3NldHMgLyBMaWNlbsOnYXMKfCBSZWN1cnNvIHwgT3JpZ2VtIHwgTGljZW7Dp2EgfAp8LS0tfC0tLXwtLS18CnwgRm90b3MgbWVudSB8IFBpY3N1bS9VbnNwbGFzaCAoZnVuZG8gY2lkYWRlICsgdGh1bWIpIHwgZ3LDoXRpcyB8CnwgU29ucyBDQzAgfCBmcmVlc291bmQub3JnIC8gT3BlbkdhbWVBcnQgKGBhc3NldHMvc291bmRzL2ApIHwgQ0MwIHwKfCBNb2RlbG8gcGlzdG9sYSB8IEtlbm5leSBTdGFydGVyIEtpdCBGUFMgKGBhc3NldHMvbW9kZWxzL3Bpc3RvbC5nbGJgKSB8IENDMCB8CnwgR2VvbWV0cmlhL3NwYXducyB8IHByb2NlZHVyYWwgKExldmVsLnRzY24pIHwgQ0MwIHwK
+# CounterGodot — TDM FPS (Godot 4.7, GDScript)
+
+Team Deathmatch **3v3** inspirado no Counter-Strike, feito em Godot 4.7 para
+Android (e desktop): você e dois bots contra três bots, ou Host/Join com um
+amigo na mesma rede. Primeiro time a **50 kills** vence; respawn em 3 segundos.
+
+![Menu do CounterGodot](menu_print.png)
+
+![Gameplay do CounterGodot](game_print.png)
+
+## Baixar e jogar (Android)
+
+1. Baixe o APK da **[release mais recente](https://github.com/lloupp/countergodot/releases/latest)**.
+2. Abra o arquivo no celular e permita instalar apps de fora da Play Store, se o Android pedir.
+3. Requisitos: Android 7.0+ (min SDK 24), tela em modo paisagem.
+4. No menu: **Jogar Solo** contra bots, **Host 7777** para criar a partida ou
+   **Join** para entrar no IP de quem criou (mesma rede Wi-Fi).
+5. O botão **ATUALIZAR** no menu avisa quando sai uma versão nova.
+
+## Como joga
+
+- **Armas:** pistola, rifle e faca (troca pelo botão/tecla de troca, recarrega no botão de recarga).
+- **Bots:** patrulham perto do spawn, perseguem quem veem (precisam de linha de
+  visão — parede protege), strafam no combate e atiram com precisão que cai com a distância.
+- **Controles touch:** joystick virtual para andar, arrastar para mirar e botões
+  de atirar, pular, agachar, recarregar e trocar de arma.
+- **Desktop:** WASD + mouse, Shift corre, Ctrl agacha, Espaço pula, R recarrega.
+
+## Para desenvolver
+
+Rodar a partida: `godot --headless --quit-after 5 res://scenes/Main.tscn` ·
+Testes: `res://scenes/TestRunner.tscn`.
+
+Export Android (SDK + export templates 4.7, keystore em `android/debug.keystore`):
+`godot --headless --export-debug "Android" build/game.apk` → landscape,
+arm64-v8a, min SDK 24 / target 34, permissão INTERNET (multiplayer ENet, porta 7777).
+
+Estrutura: `scripts/autoload/` (GameManager/Network/Team/Input/Update),
+`scripts/player/`, `scripts/weapons/`, `scripts/ai/Bot.gd`,
+`scripts/ui/` (HUD/MainMenu/TouchControls/VirtualJoystick), `scenes/`.
+
+## Assets / Licenças
+| Recurso | Origem | Licença |
+|---|---|---|
+| Fotos menu | Picsum/Unsplash (fundo cidade + thumb) | grátis |
+| Sons CC0 | freesound.org / OpenGameArt (`assets/sounds/`) | CC0 |
+| Modelo pistola | Kenney Starter Kit FPS (`assets/models/pistol.glb`) | CC0 |
+| Geometria/spawns | procedural (Level.tscn) | CC0 |
